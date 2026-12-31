@@ -1,0 +1,3 @@
+{
+    "error": "pnpm-lock.yaml has a quoted scalar going on over several lines on line 4, which no lockfile writes."
+}

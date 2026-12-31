@@ -1,0 +1,5 @@
+[wrap-file]
+directory = foo-1.0
+source_url = https://example.org/foo-1.0.tar.gz
+source_filename = foo-1.0.tar.gz
+source_hash = 0000000000000000000000000000000000000000000000000000000000000000

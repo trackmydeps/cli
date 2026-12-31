@@ -1,0 +1,13 @@
+{
+    "packages": [
+        {"name": "Monolog/Monolog", "version": "1.10"},
+        {"name": "acme/numeric", "version": 2},
+        {"name": "acme/float", "version": 6.0},
+        {"name": "symfony/yaml", "version": "v7.1.0", "version": "v7.1.1"},
+        {"name": "acme/both", "version": "1.0.0"}
+    ],
+    "packages-dev": {
+        "first": {"name": "phpunit/phpunit", "version": "11.0.0"},
+        "second": {"name": "acme/both", "version": "1.0.0"}
+    }
+}

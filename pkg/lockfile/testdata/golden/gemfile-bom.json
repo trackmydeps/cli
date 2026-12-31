@@ -1,0 +1,366 @@
+[
+    {
+        "ecosystem": "RubyGems",
+        "name": "actioncable",
+        "version": "6.1.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "actionmailbox",
+        "version": "6.1.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "actionmailer",
+        "version": "6.1.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "actionpack",
+        "version": "6.1.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "actiontext",
+        "version": "6.1.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "actionview",
+        "version": "6.1.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "activejob",
+        "version": "6.1.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "activemodel",
+        "version": "6.1.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "activerecord",
+        "version": "6.1.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "activestorage",
+        "version": "6.1.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "activesupport",
+        "version": "6.1.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "base64",
+        "version": "0.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "builder",
+        "version": "3.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "concurrent-ruby",
+        "version": "1.3.8",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "crass",
+        "version": "1.0.7",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "date",
+        "version": "3.5.1",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "drb",
+        "version": "2.2.3",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "erubi",
+        "version": "1.13.1",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "globalid",
+        "version": "1.4.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "i18n",
+        "version": "1.15.2",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "logger",
+        "version": "1.7.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "loofah",
+        "version": "2.21.1",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "mail",
+        "version": "2.9.1",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "marcel",
+        "version": "0.3.3",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "method_source",
+        "version": "1.1.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "mimemagic",
+        "version": "0.3.10",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "mini_mime",
+        "version": "1.1.5",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "mini_portile2",
+        "version": "2.5.3",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "minitest",
+        "version": "6.0.6",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "net-imap",
+        "version": "0.6.7",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "net-pop",
+        "version": "0.1.2",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "net-protocol",
+        "version": "0.4.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "net-smtp",
+        "version": "0.5.2",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "nio4r",
+        "version": "2.7.5",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "nokogiri",
+        "version": "1.11.0",
+        "isDev": null,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "prism",
+        "version": "1.9.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "racc",
+        "version": "1.8.1",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "rack",
+        "version": "2.2.2",
+        "isDev": null,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "rack-test",
+        "version": "2.2.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "rails",
+        "version": "6.1.0",
+        "isDev": null,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "rails-dom-testing",
+        "version": "2.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "rails-html-sanitizer",
+        "version": "1.5.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "railties",
+        "version": "6.1.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "rake",
+        "version": "13.4.2",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "sprockets",
+        "version": "4.1.1",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "sprockets-rails",
+        "version": "3.5.2",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "thor",
+        "version": "1.5.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "timeout",
+        "version": "0.6.1",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "tzinfo",
+        "version": "2.0.6",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "websocket-driver",
+        "version": "0.8.2",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "websocket-extensions",
+        "version": "0.1.5",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "zeitwerk",
+        "version": "2.8.3",
+        "isDev": null,
+        "isDirect": false
+    }
+]

@@ -1,0 +1,13 @@
+[package]
+name = "fixture"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+smallvec = "=1.6.0"
+time = "=0.1.43"
+local-helper = { path = "local-helper" }
+semver-parser = { git = "https://github.com/steveklabnik/semver-parser", tag = "v0.10.2" }
+
+[dev-dependencies]
+chrono = "=0.4.19"

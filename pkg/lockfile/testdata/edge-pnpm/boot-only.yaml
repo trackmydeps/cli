@@ -1,0 +1,43 @@
+---
+lockfileVersion: "9.0"
+importers:
+  .:
+    configDependencies: {}
+    packageManagerDependencies:
+      pnpm:
+        specifier: 12.4.2
+        version: 12.4.2
+packages:
+  "@pnpm/exe.darwin-arm64@12.4.2":
+    resolution:
+      integrity: sha512-A0WDo8iErfZBXgrLseQxw8i8Y9ctUpOEl/Uu+cubnTzpD8tT9ykIB548L8YTM2WD4OS+ZOHSxy8aGZcvKq8PaQ==
+    cpu:
+      - arm64
+    os:
+      - darwin
+  "@pnpm/exe.linux-x64@12.4.2":
+    resolution:
+      integrity: sha512-/pbt0UVTa8NMDhzOWLQRfZ6G9ROKXlJPZtx845BqyWfc7hCrWXhTLBd70yO2y8+E+IWN3oHM1s/JsIQNGk1yvg==
+    cpu:
+      - x64
+    os:
+      - linux
+    libc:
+      - glibc
+  pnpm@12.4.2:
+    resolution:
+      integrity: sha512-CK3GYTGAJ1x8ntraOdzwjJxhrU5+rzMKTzRh8QKw+QdCNFTRF/mOctR/7wYWBwZE17/8lzpqV/UJCm18NosHyQ==
+    engines:
+      node: ">=18.*"
+    hasBin: true
+snapshots:
+  "@pnpm/exe.darwin-arm64@12.4.2":
+    optional: true
+  "@pnpm/exe.linux-x64@12.4.2":
+    optional: true
+  pnpm@12.4.2:
+    optionalDependencies:
+      "@pnpm/exe.darwin-arm64": 12.4.2
+      "@pnpm/exe.linux-x64": 12.4.2
+
+---

@@ -1,0 +1,38 @@
+[
+  {
+    "name": "basic",
+    "file": "basic.gitmodules",
+    "base": "https://gitlab.example.com/group/app",
+    "expected": [
+      {"path": "Extern/zlib", "url": "https://github.com/madler/zlib"},
+      {"path": "Extern/openssl", "url": "https://github.com/openssl/openssl"},
+      {"path": "Extern/private", "url": "https://gitlab.example.com/team/private-lib"}
+    ]
+  },
+  {
+    "name": "relative-https",
+    "file": "relative.gitmodules",
+    "base": "https://gitlab.example.com/group/app.git",
+    "expected": [
+      {"path": "libs/sibling", "url": "https://gitlab.example.com/group/sibling"},
+      {"path": "libs/nested", "url": "https://gitlab.example.com/group/app.git/vendor/nested"},
+      {"path": "libs/two-up", "url": "https://gitlab.example.com/other-group/lib"}
+    ]
+  },
+  {
+    "name": "relative-scp",
+    "file": "relative.gitmodules",
+    "base": "git@github.com:org/app.git",
+    "expected": [
+      {"path": "libs/sibling", "url": "https://github.com/org/sibling"},
+      {"path": "libs/nested", "url": "https://github.com/org/app.git/vendor/nested"},
+      {"path": "libs/two-up", "url": "https://github.com/other-group/lib"}
+    ]
+  },
+  {
+    "name": "relative-without-base",
+    "file": "relative.gitmodules",
+    "base": "",
+    "expected": []
+  }
+]

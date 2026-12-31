@@ -1,0 +1,9 @@
+{
+    "version": "0.5",
+    "requires": [
+        "openssl/1.1.1k#3e1df5bc3d5b5ac1a3c57a4da4e44c08%1696263519.123"
+    ],
+    "build_requires": [],
+    "python_requires": [],
+    "config_requires": []
+}

@@ -1,0 +1,156 @@
+[
+    {
+        "ecosystem": "PyPI",
+        "name": "asgiref",
+        "version": "3.11.1",
+        "isDev": false,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "atomicwrites",
+        "version": "1.4.1",
+        "isDev": true,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "attrs",
+        "version": "26.1.0",
+        "isDev": true,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "certifi",
+        "version": "2026.7.22",
+        "isDev": false,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "chardet",
+        "version": "3.0.4",
+        "isDev": false,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "colorama",
+        "version": "0.4.6",
+        "isDev": true,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "django",
+        "version": "3.2",
+        "isDev": false,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "idna",
+        "version": "2.10",
+        "isDev": false,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "iniconfig",
+        "version": "2.1.0",
+        "isDev": true,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "jinja2",
+        "version": "2.11.2",
+        "isDev": true,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "markupsafe",
+        "version": "3.0.4",
+        "isDev": true,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "more-itertools",
+        "version": "10.8.0",
+        "isDev": true,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "packaging",
+        "version": "26.3",
+        "isDev": true,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "pluggy",
+        "version": "0.13.1",
+        "isDev": true,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "py",
+        "version": "1.11.0",
+        "isDev": true,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "pytest",
+        "version": "6.0.0",
+        "isDev": true,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "pytz",
+        "version": "2026.5",
+        "isDev": false,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "requests",
+        "version": "2.25.0",
+        "isDev": false,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "sqlparse",
+        "version": "0.5.5",
+        "isDev": false,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "toml",
+        "version": "0.10.2",
+        "isDev": true,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "typing-extensions",
+        "version": "4.16.0",
+        "isDev": false,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "urllib3",
+        "version": "1.26.20",
+        "isDev": false,
+        "isDirect": false
+    }
+]

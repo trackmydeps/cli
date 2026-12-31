@@ -1,0 +1,6 @@
+[tool.poetry.dependencies]
+python = "^3.9"
+django = "3.2"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "6.0.0"

@@ -1,0 +1,10 @@
+﻿# Production pins
+Django==3.2.0
+requests[security]==2.25.0 ; python_version >= "3.6"
+PyYAML===5.3
+urllib3>=1.26,<2
+flask
+-e git+https://github.com/pallets/click.git#egg=click
+https://example.com/pkgs/some-1.0.tar.gz
+-c constraints.txt
+-r common.txt

@@ -1,0 +1,23 @@
+[
+    {
+        "ecosystem": "PyPI",
+        "name": "Django",
+        "version": "3.2",
+        "isDev": null,
+        "isDirect": null
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "sqlparse",
+        "version": "0.4.1",
+        "isDev": null,
+        "isDirect": null
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "pytest",
+        "version": "6.0.0",
+        "isDev": null,
+        "isDirect": null
+    }
+]

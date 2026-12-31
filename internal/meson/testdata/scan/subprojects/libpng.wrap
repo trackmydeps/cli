@@ -1,0 +1,6 @@
+[wrap-file]
+directory = libpng-1.6.49
+source_url = https://github.com/pnggroup/libpng/archive/v1.6.49.tar.gz
+source_filename = libpng-1.6.49.tar.gz
+source_hash = e425762fdfb9bb30a5d2da29c0067570e96b5d41d79c659cf0dad861e9df738e
+wrapdb_version = 1.6.49-1

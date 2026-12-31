@@ -1,0 +1,526 @@
+{
+  "ecosystem": "Ubuntu:22.04:LTS",
+  "packages": [
+    {
+      "name": "adduser",
+      "version": "3.118ubuntu5",
+      "binaries": [
+        "adduser"
+      ]
+    },
+    {
+      "name": "apt",
+      "version": "2.4.15ubuntu0.1",
+      "binaries": [
+        "apt",
+        "libapt-pkg6.0"
+      ]
+    },
+    {
+      "name": "base-files",
+      "version": "12ubuntu4.7",
+      "binaries": [
+        "base-files"
+      ]
+    },
+    {
+      "name": "base-passwd",
+      "version": "3.5.52build1",
+      "binaries": [
+        "base-passwd"
+      ]
+    },
+    {
+      "name": "bash",
+      "version": "5.1-6ubuntu1.1",
+      "binaries": [
+        "bash"
+      ]
+    },
+    {
+      "name": "util-linux",
+      "version": "2.37.2-4ubuntu3.6",
+      "binaries": [
+        "bsdutils",
+        "libblkid1",
+        "libmount1",
+        "libsmartcols1",
+        "libuuid1",
+        "mount",
+        "util-linux"
+      ]
+    },
+    {
+      "name": "coreutils",
+      "version": "8.32-4.1ubuntu1.4",
+      "binaries": [
+        "coreutils"
+      ]
+    },
+    {
+      "name": "dash",
+      "version": "0.5.11+git20210903+057cd650a4ed-3build1",
+      "binaries": [
+        "dash"
+      ]
+    },
+    {
+      "name": "debconf",
+      "version": "1.5.79ubuntu1",
+      "binaries": [
+        "debconf"
+      ]
+    },
+    {
+      "name": "debianutils",
+      "version": "5.5-1ubuntu2",
+      "binaries": [
+        "debianutils"
+      ]
+    },
+    {
+      "name": "diffutils",
+      "version": "1:3.8-0ubuntu2.1",
+      "binaries": [
+        "diffutils"
+      ]
+    },
+    {
+      "name": "dpkg",
+      "version": "1.21.1ubuntu2.6",
+      "binaries": [
+        "dpkg"
+      ]
+    },
+    {
+      "name": "e2fsprogs",
+      "version": "1.46.5-2ubuntu1.2",
+      "binaries": [
+        "e2fsprogs",
+        "libcom-err2",
+        "libext2fs2",
+        "libss2",
+        "logsave"
+      ]
+    },
+    {
+      "name": "findutils",
+      "version": "4.8.0-1ubuntu3",
+      "binaries": [
+        "findutils"
+      ]
+    },
+    {
+      "name": "gcc-12",
+      "version": "12.3.0-1ubuntu1~22.04.3",
+      "binaries": [
+        "gcc-12-base",
+        "libgcc-s1",
+        "libstdc++6"
+      ]
+    },
+    {
+      "name": "gnupg2",
+      "version": "2.2.27-3ubuntu2.5",
+      "binaries": [
+        "gpgv"
+      ]
+    },
+    {
+      "name": "grep",
+      "version": "3.7-1build1",
+      "binaries": [
+        "grep"
+      ]
+    },
+    {
+      "name": "gzip",
+      "version": "1.10-4ubuntu4.2",
+      "binaries": [
+        "gzip"
+      ]
+    },
+    {
+      "name": "hostname",
+      "version": "3.23ubuntu2",
+      "binaries": [
+        "hostname"
+      ]
+    },
+    {
+      "name": "init-system-helpers",
+      "version": "1.62",
+      "binaries": [
+        "init-system-helpers"
+      ]
+    },
+    {
+      "name": "acl",
+      "version": "2.3.1-1",
+      "binaries": [
+        "libacl1"
+      ]
+    },
+    {
+      "name": "attr",
+      "version": "1:2.5.1-1ubuntu0.1",
+      "binaries": [
+        "libattr1"
+      ]
+    },
+    {
+      "name": "audit",
+      "version": "1:3.0.7-1ubuntu0.1",
+      "binaries": [
+        "libaudit-common",
+        "libaudit1"
+      ]
+    },
+    {
+      "name": "bzip2",
+      "version": "1.0.8-5ubuntu0.1",
+      "binaries": [
+        "libbz2-1.0"
+      ]
+    },
+    {
+      "name": "glibc",
+      "version": "2.35-0ubuntu3.18",
+      "binaries": [
+        "libc-bin",
+        "libc6"
+      ]
+    },
+    {
+      "name": "libcap-ng",
+      "version": "0.7.9-2.2build3",
+      "binaries": [
+        "libcap-ng0"
+      ]
+    },
+    {
+      "name": "libcap2",
+      "version": "1:2.44-1ubuntu0.22.04.3",
+      "binaries": [
+        "libcap2"
+      ]
+    },
+    {
+      "name": "libxcrypt",
+      "version": "1:4.4.27-1",
+      "binaries": [
+        "libcrypt1"
+      ]
+    },
+    {
+      "name": "db5.3",
+      "version": "5.3.28+dfsg1-0.8ubuntu3",
+      "binaries": [
+        "libdb5.3"
+      ]
+    },
+    {
+      "name": "cdebconf",
+      "version": "0.261ubuntu1",
+      "binaries": [
+        "libdebconfclient0"
+      ]
+    },
+    {
+      "name": "libffi",
+      "version": "3.4.2-4",
+      "binaries": [
+        "libffi8"
+      ]
+    },
+    {
+      "name": "libgcrypt20",
+      "version": "1.9.4-3ubuntu3.3",
+      "binaries": [
+        "libgcrypt20"
+      ]
+    },
+    {
+      "name": "gmp",
+      "version": "2:6.2.1+dfsg-3ubuntu1",
+      "binaries": [
+        "libgmp10"
+      ]
+    },
+    {
+      "name": "gnutls28",
+      "version": "3.7.3-4ubuntu1.9",
+      "binaries": [
+        "libgnutls30"
+      ]
+    },
+    {
+      "name": "libgpg-error",
+      "version": "1.43-3",
+      "binaries": [
+        "libgpg-error0"
+      ]
+    },
+    {
+      "name": "krb5",
+      "version": "1.19.2-2ubuntu0.10",
+      "binaries": [
+        "libgssapi-krb5-2",
+        "libk5crypto3",
+        "libkrb5-3",
+        "libkrb5support0"
+      ]
+    },
+    {
+      "name": "nettle",
+      "version": "3.7.3-1build2",
+      "binaries": [
+        "libhogweed6",
+        "libnettle8"
+      ]
+    },
+    {
+      "name": "libidn2",
+      "version": "2.3.2-2build1",
+      "binaries": [
+        "libidn2-0"
+      ]
+    },
+    {
+      "name": "keyutils",
+      "version": "1.6.1-2ubuntu3",
+      "binaries": [
+        "libkeyutils1"
+      ]
+    },
+    {
+      "name": "lz4",
+      "version": "1.9.3-2build2",
+      "binaries": [
+        "liblz4-1"
+      ]
+    },
+    {
+      "name": "xz-utils",
+      "version": "5.2.5-2ubuntu1.2",
+      "binaries": [
+        "liblzma5"
+      ]
+    },
+    {
+      "name": "ncurses",
+      "version": "6.3-2ubuntu0.3",
+      "binaries": [
+        "libncurses6",
+        "libncursesw6",
+        "libtinfo6",
+        "ncurses-base",
+        "ncurses-bin"
+      ]
+    },
+    {
+      "name": "libnsl",
+      "version": "1.3.0-2build2",
+      "binaries": [
+        "libnsl2"
+      ]
+    },
+    {
+      "name": "p11-kit",
+      "version": "0.24.0-6ubuntu0.1",
+      "binaries": [
+        "libp11-kit0"
+      ]
+    },
+    {
+      "name": "pam",
+      "version": "1.4.0-11ubuntu2.8",
+      "binaries": [
+        "libpam-modules",
+        "libpam-modules-bin",
+        "libpam-runtime",
+        "libpam0g"
+      ]
+    },
+    {
+      "name": "pcre2",
+      "version": "10.39-3ubuntu0.2",
+      "binaries": [
+        "libpcre2-8-0"
+      ]
+    },
+    {
+      "name": "pcre3",
+      "version": "2:8.39-13ubuntu0.22.04.1",
+      "binaries": [
+        "libpcre3"
+      ]
+    },
+    {
+      "name": "procps",
+      "version": "2:3.3.17-6ubuntu2.1",
+      "binaries": [
+        "libprocps8",
+        "procps"
+      ]
+    },
+    {
+      "name": "libseccomp",
+      "version": "2.5.3-2ubuntu3~22.04.1",
+      "binaries": [
+        "libseccomp2"
+      ]
+    },
+    {
+      "name": "libselinux",
+      "version": "3.3-1build2",
+      "binaries": [
+        "libselinux1"
+      ]
+    },
+    {
+      "name": "libsemanage",
+      "version": "3.3-1build2",
+      "binaries": [
+        "libsemanage-common",
+        "libsemanage2"
+      ]
+    },
+    {
+      "name": "libsepol",
+      "version": "3.3-1build1",
+      "binaries": [
+        "libsepol2"
+      ]
+    },
+    {
+      "name": "openssl",
+      "version": "3.0.2-0ubuntu1.30",
+      "binaries": [
+        "libssl3"
+      ]
+    },
+    {
+      "name": "systemd",
+      "version": "249.11-0ubuntu3.23",
+      "binaries": [
+        "libsystemd0",
+        "libudev1"
+      ]
+    },
+    {
+      "name": "libtasn1-6",
+      "version": "4.18.0-4ubuntu0.2",
+      "binaries": [
+        "libtasn1-6"
+      ]
+    },
+    {
+      "name": "libtirpc",
+      "version": "1.3.2-2ubuntu0.1",
+      "binaries": [
+        "libtirpc-common",
+        "libtirpc3"
+      ]
+    },
+    {
+      "name": "libunistring",
+      "version": "1.0-1",
+      "binaries": [
+        "libunistring2"
+      ]
+    },
+    {
+      "name": "xxhash",
+      "version": "0.8.1-1",
+      "binaries": [
+        "libxxhash0"
+      ]
+    },
+    {
+      "name": "libzstd",
+      "version": "1.4.8+dfsg-3build1",
+      "binaries": [
+        "libzstd1"
+      ]
+    },
+    {
+      "name": "shadow",
+      "version": "1:4.8.1-2ubuntu2.2",
+      "binaries": [
+        "login",
+        "passwd"
+      ]
+    },
+    {
+      "name": "lsb",
+      "version": "11.1.0ubuntu4",
+      "binaries": [
+        "lsb-base"
+      ]
+    },
+    {
+      "name": "mawk",
+      "version": "1.3.4.20200120-3",
+      "binaries": [
+        "mawk"
+      ]
+    },
+    {
+      "name": "perl",
+      "version": "5.34.0-3ubuntu1.10",
+      "binaries": [
+        "perl-base"
+      ]
+    },
+    {
+      "name": "sed",
+      "version": "4.8-1ubuntu2.1",
+      "binaries": [
+        "sed"
+      ]
+    },
+    {
+      "name": "sensible-utils",
+      "version": "0.0.17",
+      "binaries": [
+        "sensible-utils"
+      ]
+    },
+    {
+      "name": "sysvinit",
+      "version": "3.01-1ubuntu1",
+      "binaries": [
+        "sysvinit-utils"
+      ]
+    },
+    {
+      "name": "tar",
+      "version": "1.34+dfsg-1ubuntu0.1.22.04.6",
+      "binaries": [
+        "tar"
+      ]
+    },
+    {
+      "name": "ubuntu-keyring",
+      "version": "2021.03.26",
+      "binaries": [
+        "ubuntu-keyring"
+      ]
+    },
+    {
+      "name": "usrmerge",
+      "version": "25ubuntu2",
+      "binaries": [
+        "usrmerge"
+      ]
+    },
+    {
+      "name": "zlib",
+      "version": "1:1.2.11.dfsg-2ubuntu9.2",
+      "binaries": [
+        "zlib1g"
+      ]
+    }
+  ]
+}

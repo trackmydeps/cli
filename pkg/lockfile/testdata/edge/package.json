@@ -1,0 +1,1 @@
+{"name": "edge", "dependencies": {"@babel/core": "^7.0.0", "old-lodash": "npm:lodash@4.17.15"}, "devDependencies": {"jest": "^29.0.0"}, "peerDependencies": {"missing": "^1"}}

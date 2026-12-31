@@ -1,0 +1,44 @@
+[
+    {
+        "ecosystem": "Packagist",
+        "name": "Monolog/Monolog",
+        "version": "1.10",
+        "isDev": false,
+        "isDirect": null
+    },
+    {
+        "ecosystem": "Packagist",
+        "name": "acme/numeric",
+        "version": "2",
+        "isDev": false,
+        "isDirect": null
+    },
+    {
+        "ecosystem": "Packagist",
+        "name": "acme/float",
+        "version": "6",
+        "isDev": false,
+        "isDirect": null
+    },
+    {
+        "ecosystem": "Packagist",
+        "name": "symfony/yaml",
+        "version": "v7.1.1",
+        "isDev": false,
+        "isDirect": null
+    },
+    {
+        "ecosystem": "Packagist",
+        "name": "acme/both",
+        "version": "1.0.0",
+        "isDev": false,
+        "isDirect": null
+    },
+    {
+        "ecosystem": "Packagist",
+        "name": "phpunit/phpunit",
+        "version": "11.0.0",
+        "isDev": true,
+        "isDirect": null
+    }
+]

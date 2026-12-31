@@ -1,0 +1,5 @@
+# c
+com.a:b:1.0=testRuntimeClasspath
+com.a:c:2.0=runtimeClasspath,testRuntimeClasspath
+com.a:d:3.0=
+empty=annotationProcessor

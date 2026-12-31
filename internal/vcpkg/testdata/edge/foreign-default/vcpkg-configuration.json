@@ -1,0 +1,7 @@
+{
+  "default-registry": {
+    "kind": "git",
+    "repository": "https://example.com/company/vcpkg-ports.git",
+    "baseline": "dacf4de488094a384ca2c202b923ccc097956e0c"
+  }
+}

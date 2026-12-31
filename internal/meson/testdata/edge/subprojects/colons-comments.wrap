@@ -1,0 +1,8 @@
+; a comment
+  # an indented comment
+[wrap-git]
+URL: https://github.com/libsdl-org/SDL.git
+Revision: release-2.30.0
+
+[provide]
+sdl2 = sdl2_dep

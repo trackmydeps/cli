@@ -1,0 +1,598 @@
+[
+  {
+    "name": "gtk",
+    "dir": "real/gtk",
+    "expected": [
+      {
+        "name": "https://github.com/microsoft/directx-headers",
+        "version": "v1.611.0",
+        "path": "subprojects/DirectX-Headers.wrap"
+      },
+      {
+        "name": "https://github.com/accesskit/accesskit-c",
+        "version": "0.18.0",
+        "path": "subprojects/accesskit-c.wrap"
+      },
+      {
+        "name": "https://gitlab.freedesktop.org/cairo/cairo",
+        "version": "1.18.2",
+        "path": "subprojects/cairo.wrap"
+      },
+      {
+        "name": "https://github.com/fribidi/fribidi",
+        "version": "v1.0.16",
+        "path": "subprojects/fribidi.wrap"
+      },
+      {
+        "name": "https://gitlab.gnome.org/gnome/gdk-pixbuf",
+        "version": "2.43.3",
+        "path": "subprojects/gdk-pixbuf.wrap"
+      },
+      {
+        "name": "https://gitlab.gnome.org/gnome/gi-docgen",
+        "version": "main",
+        "path": "subprojects/gi-docgen.wrap"
+      },
+      {
+        "name": "https://gitlab.gnome.org/gnome/glib",
+        "version": "2.90.0",
+        "path": "subprojects/glib.wrap"
+      },
+      {
+        "name": "https://gitlab.gnome.org/gnome/gobject-introspection",
+        "version": "1.84.0",
+        "path": "subprojects/gobject-introspection.wrap"
+      },
+      {
+        "name": "https://github.com/ebassi/graphene",
+        "version": "f89522ca60a76512b8b85c7b8e4d16b94849f22f",
+        "path": "subprojects/graphene.wrap"
+      },
+      {
+        "name": "https://github.com/connorskees/grass",
+        "version": "master",
+        "path": "subprojects/grass.wrap"
+      },
+      {
+        "name": "https://gitlab.freedesktop.org/gstreamer/gstreamer",
+        "version": "1.28",
+        "path": "subprojects/gstreamer-full.wrap"
+      },
+      {
+        "name": "https://github.com/harfbuzz/harfbuzz",
+        "version": "14.4.0",
+        "path": "subprojects/harfbuzz.wrap"
+      },
+      {
+        "name": "https://gitlab.gnome.org/world/libcloudproviders",
+        "version": "0.3.1",
+        "path": "subprojects/libcloudproviders.wrap"
+      },
+      {
+        "name": "https://github.com/anholt/libepoxy",
+        "version": "2df68f811fc1a5f0a6d372ecdb887333ad3f540f",
+        "path": "subprojects/libepoxy.wrap"
+      },
+      {
+        "name": "libjpeg-turbo",
+        "version": "",
+        "path": "subprojects/libjpeg-turbo.wrap",
+        "uncheckedReason": "wrap-wrapdb"
+      },
+      {
+        "name": "libpng",
+        "version": "",
+        "path": "subprojects/libpng.wrap",
+        "uncheckedReason": "wrap-wrapdb"
+      },
+      {
+        "name": "libtiff",
+        "version": "",
+        "path": "subprojects/libtiff.wrap",
+        "uncheckedReason": "wrap-wrapdb"
+      },
+      {
+        "name": "https://gitlab.gnome.org/gnome/pango",
+        "version": "main",
+        "path": "subprojects/pango.wrap"
+      },
+      {
+        "name": "https://gitlab.gnome.org/gnome/sysprof",
+        "version": "50.0",
+        "path": "subprojects/sysprof.wrap"
+      },
+      {
+        "name": "https://gitlab.freedesktop.org/wayland/wayland-protocols",
+        "version": "1.48",
+        "path": "subprojects/wayland-protocols.wrap"
+      },
+      {
+        "name": "https://gitlab.freedesktop.org/wayland/wayland",
+        "version": "1.24.0",
+        "path": "subprojects/wayland.wrap"
+      }
+    ]
+  },
+  {
+    "name": "criterion",
+    "dir": "real/criterion",
+    "expected": [
+      {
+        "name": "https://github.com/snaipe/boxfort",
+        "version": "v0.1.8",
+        "path": "subprojects/boxfort.wrap"
+      },
+      {
+        "name": "https://github.com/mranno/debugbreak",
+        "version": "83bf7e933311b88613cbaadeced9c2e2c811054a",
+        "path": "subprojects/debugbreak.wrap"
+      },
+      {
+        "name": "https://github.com/attractivechaos/klib",
+        "version": "97a0fcb790b43b9e5da8994f4671021fec036f19",
+        "path": "subprojects/klib.wrap"
+      },
+      {
+        "name": "https://gitlab.freedesktop.org/gstreamer/meson-ports/libffi",
+        "version": "meson",
+        "path": "subprojects/libffi.wrap"
+      },
+      {
+        "name": "https://github.com/libgit2/libgit2",
+        "version": "v0.25.1",
+        "path": "subprojects/libgit2-cmake.wrap"
+      },
+      {
+        "name": "https://github.com/nanomsg/nanomsg",
+        "version": "1.2.4",
+        "path": "subprojects/nanomsg-cmake.wrap"
+      },
+      {
+        "name": "https://github.com/nanopb/nanopb",
+        "version": "nanopb-0.4.9.2",
+        "path": "subprojects/nanopb-cmake.wrap"
+      }
+    ]
+  },
+  {
+    "name": "vapoursynth",
+    "dir": "real/vapoursynth",
+    "expected": [
+      {
+        "name": "https://github.com/khronosgroup/glslang",
+        "version": "vulkan-sdk-1.4.357.0",
+        "path": "subprojects/glslang.wrap"
+      },
+      {
+        "name": "https://github.com/sekrit-twc/libp2p",
+        "version": "HEAD",
+        "path": "subprojects/libp2p.wrap"
+      },
+      {
+        "name": "https://github.com/khronosgroup/vulkan-headers",
+        "version": "vulkan-sdk-1.4.357.0",
+        "path": "subprojects/vulkan-headers.wrap"
+      },
+      {
+        "name": "https://github.com/sekrit-twc/zimg",
+        "version": "HEAD",
+        "path": "subprojects/zimg.wrap"
+      }
+    ]
+  },
+  {
+    "name": "frida-core",
+    "dir": "real/frida-core",
+    "expected": [
+      {
+        "name": "https://github.com/frida-forks/brotli",
+        "version": "dd581fd4fea06096e3949ad6cb16775538d0ef47",
+        "path": "subprojects/brotli.wrap"
+      },
+      {
+        "name": "https://github.com/frida/efni",
+        "version": "d0a03c2b32cc4a96b0294991983bf1fda8c49535",
+        "path": "subprojects/efni.wrap"
+      },
+      {
+        "name": "https://github.com/frida/frida-gum",
+        "version": "17.31.0",
+        "path": "subprojects/frida-gum.wrap"
+      },
+      {
+        "name": "https://github.com/frida-forks/glib",
+        "version": "c0b58a65f1137fafaf5847fbdd459f1f3a337056",
+        "path": "subprojects/glib.wrap"
+      },
+      {
+        "name": "https://github.com/frida/idun",
+        "version": "c4530b4bf2a6f30dfac0df23eb35bd0608641c9a",
+        "path": "subprojects/idun.wrap"
+      },
+      {
+        "name": "https://github.com/frida-forks/libbpf",
+        "version": "9c4e176810717e27b6990a8722b252fc1967667f",
+        "path": "subprojects/libbpf.wrap"
+      },
+      {
+        "name": "https://github.com/frida-forks/libgee",
+        "version": "a717dd0e2405cfdfb1983a3fdab7165135e2eddf",
+        "path": "subprojects/libgee.wrap"
+      },
+      {
+        "name": "https://github.com/frida-forks/libnice",
+        "version": "91e2d02edb2999786d7ac854f99bdfd7832df64f",
+        "path": "subprojects/libnice.wrap"
+      },
+      {
+        "name": "https://github.com/frida-forks/lzfse",
+        "version": "5cfb7c86919d3c2c636d0d7552b51855a611ba1c",
+        "path": "subprojects/lzfse.wrap"
+      },
+      {
+        "name": "https://github.com/frida-forks/openssl",
+        "version": "a94348d1cd4fb009e7c590fe4e193c2ea89f5ab8",
+        "path": "subprojects/openssl.wrap"
+      },
+      {
+        "name": "https://github.com/frida-forks/selinux",
+        "version": "507985d931eb1f0227218d5d845634e602426c20",
+        "path": "subprojects/selinux.wrap"
+      },
+      {
+        "name": "https://github.com/frida-forks/termux-elf-cleaner",
+        "version": "85ed0baf1ce6abc1bf2cde92c808cc853d0bf791",
+        "path": "subprojects/termux-elf-cleaner.wrap"
+      },
+      {
+        "name": "https://github.com/frida-forks/usrsctp",
+        "version": "bfd359be44adc76c55efacce9a2f71ff0a7f8cd4",
+        "path": "subprojects/usrsctp.wrap"
+      }
+    ]
+  },
+  {
+    "name": "yabridge",
+    "dir": "real/yabridge",
+    "expected": [
+      {
+        "name": "https://github.com/chriskohlhoff/asio",
+        "version": "ed6aa8a13d51dfc6c00ae453fc9fb7df5d6ea963",
+        "path": "subprojects/asio.wrap"
+      },
+      {
+        "name": "https://github.com/fraillt/bitsery",
+        "version": "d1a47e06e2104b195a19c73b61f1d5c1dceaa228",
+        "path": "subprojects/bitsery.wrap"
+      },
+      {
+        "name": "https://github.com/free-audio/clap",
+        "version": "094bb76c85366a13cc6c49292226d8608d6ae50c",
+        "path": "subprojects/clap.wrap"
+      },
+      {
+        "name": "https://github.com/naios/function2",
+        "version": "9e303865d14f1204f09379e37bbeb30c4375139a",
+        "path": "subprojects/function2.wrap"
+      },
+      {
+        "name": "https://github.com/gulrak/filesystem",
+        "version": "8a2edd6d92ed820521d42c94d179462bf06b5ed3",
+        "path": "subprojects/ghc_filesystem.wrap"
+      },
+      {
+        "name": "https://github.com/marzer/tomlplusplus",
+        "version": "30172438cee64926dc41fdd9c11fb3ba5b2ba9de",
+        "path": "subprojects/tomlplusplus.wrap"
+      },
+      {
+        "name": "https://github.com/robbert-vdh/vst3sdk",
+        "version": "v3.7.7_build_19-patched",
+        "path": "subprojects/vst3.wrap"
+      }
+    ]
+  },
+  {
+    "name": "tad-dftd3",
+    "dir": "real/tad-dftd3",
+    "expected": [
+      {
+        "name": "jonquil",
+        "version": "",
+        "path": "subprojects/jonquil.wrap",
+        "uncheckedReason": "wrap-redirect"
+      },
+      {
+        "name": "mctc-lib",
+        "version": "",
+        "path": "subprojects/mctc-lib.wrap",
+        "uncheckedReason": "wrap-redirect"
+      },
+      {
+        "name": "mstore",
+        "version": "",
+        "path": "subprojects/mstore.wrap",
+        "uncheckedReason": "wrap-redirect"
+      },
+      {
+        "name": "test-drive",
+        "version": "",
+        "path": "subprojects/test-drive.wrap",
+        "uncheckedReason": "wrap-redirect"
+      },
+      {
+        "name": "toml-f",
+        "version": "",
+        "path": "subprojects/toml-f.wrap",
+        "uncheckedReason": "wrap-redirect"
+      }
+    ]
+  },
+  {
+    "name": "pidgin",
+    "dir": "real/pidgin",
+    "expected": [
+      {
+        "name": "https://bitbucket.com/gplugin/gplugin",
+        "version": "",
+        "path": "subprojects/gplugin.wrap",
+        "uncheckedReason": "wrap-not-git"
+      },
+      {
+        "name": "https://bitbucket.com/pidgin/libgnt",
+        "version": "",
+        "path": "subprojects/libgnt.wrap",
+        "uncheckedReason": "wrap-not-git"
+      },
+      {
+        "name": "https://bitbucket.com/pidgin/talkatu",
+        "version": "",
+        "path": "subprojects/talkatu.wrap",
+        "uncheckedReason": "wrap-not-git"
+      }
+    ]
+  },
+  {
+    "name": "meson-svn-wrap",
+    "dir": "real/meson-svn-wrap",
+    "expected": [
+      {
+        "name": "https://svn.code.sf.net/p/mesonsubproject/code/trunk",
+        "version": "",
+        "path": "subprojects/samplesubproject.wrap",
+        "uncheckedReason": "wrap-not-git"
+      }
+    ]
+  },
+  {
+    "name": "edge",
+    "dir": "edge",
+    "expected": [
+      {
+        "name": "https://github.com/catchorg/catch2",
+        "version": "v3.5.2",
+        "path": "subprojects/checkedout.wrap"
+      },
+      {
+        "name": "https://github.com/libsdl-org/sdl",
+        "version": "release-2.30.0",
+        "path": "subprojects/colons-comments.wrap"
+      },
+      {
+        "name": "https://github.com/fmtlib/fmt",
+        "version": "10.2.1",
+        "path": "subprojects/credentials.wrap"
+      },
+      {
+        "name": "https://github.com/google/googletest",
+        "version": "v1.14.0",
+        "path": "subprojects/crlf.wrap"
+      },
+      {
+        "name": "https://github.com/nlohmann/json",
+        "version": "v3.11.3",
+        "path": "subprojects/defaults.wrap"
+      },
+      {
+        "name": "directory-path",
+        "version": "",
+        "path": "subprojects/directory-path.wrap",
+        "uncheckedReason": "wrap-malformed"
+      },
+      {
+        "name": "duplicate-key",
+        "version": "",
+        "path": "subprojects/duplicate-key.wrap",
+        "uncheckedReason": "wrap-malformed"
+      },
+      {
+        "name": "duplicate-section",
+        "version": "",
+        "path": "subprojects/duplicate-section.wrap",
+        "uncheckedReason": "wrap-malformed"
+      },
+      {
+        "name": "https://github.com/nlohmann/json",
+        "version": "",
+        "path": "subprojects/empty-revision.wrap",
+        "uncheckedReason": "wrap-no-revision"
+      },
+      {
+        "name": "empty",
+        "version": "",
+        "path": "subprojects/empty.wrap",
+        "uncheckedReason": "wrap-malformed"
+      },
+      {
+        "name": "file-url",
+        "version": "",
+        "path": "subprojects/file-url.wrap",
+        "uncheckedReason": "wrap-local-url"
+      },
+      {
+        "name": "gone",
+        "version": "",
+        "path": "subprojects/gone.wrap",
+        "uncheckedReason": "wrap-redirect"
+      },
+      {
+        "name": "https://github.com/madler/zlib",
+        "version": "HEAD",
+        "path": "subprojects/head-lower.wrap"
+      },
+      {
+        "name": "inline-comment",
+        "version": "",
+        "path": "subprojects/inline-comment.wrap",
+        "uncheckedReason": "wrap-malformed"
+      },
+      {
+        "name": "https://github.com/neargye/magic_enum",
+        "version": "v0.9.5",
+        "path": "subprojects/vendored/subprojects/inner.wrap"
+      },
+      {
+        "name": "missing-equals",
+        "version": "",
+        "path": "subprojects/missing-equals.wrap",
+        "uncheckedReason": "wrap-malformed"
+      },
+      {
+        "name": "multiline",
+        "version": "",
+        "path": "subprojects/multiline.wrap",
+        "uncheckedReason": "wrap-malformed"
+      },
+      {
+        "name": "https://github.com/nlohmann/json",
+        "version": "",
+        "path": "subprojects/no-revision.wrap",
+        "uncheckedReason": "wrap-no-revision"
+      },
+      {
+        "name": "no-section",
+        "version": "",
+        "path": "subprojects/no-section.wrap",
+        "uncheckedReason": "wrap-malformed"
+      },
+      {
+        "name": "no-url",
+        "version": "",
+        "path": "subprojects/no-url.wrap",
+        "uncheckedReason": "wrap-malformed"
+      },
+      {
+        "name": "outside",
+        "version": "",
+        "path": "subprojects/outside.wrap",
+        "uncheckedReason": "wrap-malformed"
+      },
+      {
+        "name": "plain-file",
+        "version": "",
+        "path": "subprojects/plain-file.wrap",
+        "uncheckedReason": "wrap-file"
+      },
+      {
+        "name": "provide-first",
+        "version": "",
+        "path": "subprojects/provide-first.wrap",
+        "uncheckedReason": "wrap-malformed"
+      },
+      {
+        "name": "redirect-no-filename",
+        "version": "",
+        "path": "subprojects/redirect-no-filename.wrap",
+        "uncheckedReason": "wrap-malformed"
+      },
+      {
+        "name": "relative",
+        "version": "",
+        "path": "subprojects/relative.wrap",
+        "uncheckedReason": "wrap-local-url"
+      },
+      {
+        "name": "https://github.com/gabime/spdlog",
+        "version": "v1.14.1",
+        "path": "subprojects/scp.wrap"
+      },
+      {
+        "name": "svn-local",
+        "version": "",
+        "path": "subprojects/svn-local.wrap",
+        "uncheckedReason": "wrap-not-git"
+      },
+      {
+        "name": "transitive",
+        "version": "",
+        "path": "subprojects/transitive.wrap",
+        "uncheckedReason": "wrap-redirect"
+      },
+      {
+        "name": "unknown-type",
+        "version": "",
+        "path": "subprojects/unknown-type.wrap",
+        "uncheckedReason": "wrap-malformed"
+      },
+      {
+        "name": "https://github.com/madler/zlib",
+        "version": "51b7f2abdade71cd9bb0e7a373ef2610ec6f9daf",
+        "path": "subprojects/upper-sha.wrap"
+      },
+      {
+        "name": "wrapdb-v1",
+        "version": "",
+        "path": "subprojects/wrapdb-v1.wrap",
+        "uncheckedReason": "wrap-wrapdb"
+      },
+      {
+        "name": "https://gitlab.com/libeigen/eigen",
+        "version": "3.4.0",
+        "path": "subprojects/vendored/subprojects/deeper.wrap"
+      }
+    ]
+  },
+  {
+    "name": "scan",
+    "dir": "scan",
+    "expected": [
+      {
+        "name": "https://github.com/fmtlib/fmt",
+        "version": "",
+        "path": "subprojects/fmt.wrap",
+        "uncheckedReason": "wrap-no-revision"
+      },
+      {
+        "name": "https://github.com/nlohmann/json",
+        "version": "develop",
+        "path": "subprojects/json.wrap"
+      },
+      {
+        "name": "libpng",
+        "version": "",
+        "path": "subprojects/libpng.wrap",
+        "uncheckedReason": "wrap-wrapdb"
+      },
+      {
+        "name": "https://github.com/openssl/openssl",
+        "version": "openssl-3.0.5",
+        "path": "subprojects/openssl.wrap"
+      },
+      {
+        "name": "https://github.com/madler/zlib",
+        "version": "v9.9.9",
+        "path": "subprojects/zlib-legacy.wrap"
+      },
+      {
+        "name": "https://github.com/zlib-ng/zlib-ng",
+        "version": "HEAD",
+        "path": "subprojects/zlib-ng.wrap"
+      },
+      {
+        "name": "https://github.com/madler/zlib",
+        "version": "v1.2.11",
+        "path": "subprojects/zlib.wrap"
+      }
+    ]
+  }
+]

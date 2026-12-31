@@ -1,0 +1,69 @@
+{
+  "ecosystem": "Ubuntu:24.04:LTS",
+  "packages": [
+    {
+      "name": "base-files",
+      "version": "13ubuntu10.5",
+      "binaries": [
+        "base-files"
+      ]
+    },
+    {
+      "name": "zlib",
+      "version": "1:1.3.dfsg-3.1ubuntu2.3",
+      "binaries": [
+        "zlib1g"
+      ]
+    },
+    {
+      "name": "tar",
+      "version": "1.35+dfsg-3ubuntu0.4",
+      "binaries": [
+        "tar"
+      ]
+    },
+    {
+      "name": "ncurses",
+      "version": "6.4+20240113-1ubuntu2.2",
+      "binaries": [
+        "ncurses-bin"
+      ]
+    },
+    {
+      "name": "pam",
+      "version": "1.5.3-5ubuntu5.7",
+      "binaries": [
+        "libpam-modules"
+      ]
+    },
+    {
+      "name": "openssl",
+      "version": "3.0.13-0ubuntu3.16",
+      "binaries": [
+        "libssl3t64"
+      ]
+    },
+    {
+      "name": "glibc",
+      "version": "2.39-0ubuntu8.9",
+      "binaries": [
+        "libc-bin"
+      ]
+    },
+    {
+      "name": "bash",
+      "version": "5.2.21-2ubuntu4",
+      "binaries": [
+        "bash"
+      ]
+    },
+    {
+      "name": "nginx-common",
+      "version": "",
+      "uncheckedReason": "dpkg-no-version",
+      "binaries": [
+        "nginx-common"
+      ]
+    }
+  ]
+}

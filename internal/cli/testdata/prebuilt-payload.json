@@ -1,0 +1,149 @@
+{
+  "path": "Extern/lib#Native",
+  "ecosystem": "Native",
+  "toolchains": [
+    "Debian clang 19.1.7",
+    "GCC 16.2.0"
+  ],
+  "packages": [
+    {
+      "name": "argon2",
+      "version": "",
+      "isDev": null,
+      "isDirect": true,
+      "path": "libargon2.a",
+      "uncheckedReason": "binary-no-version"
+    },
+    {
+      "name": "freetype",
+      "version": "",
+      "isDev": null,
+      "isDirect": true,
+      "path": "freetype.lib",
+      "uncheckedReason": "binary-no-version"
+    },
+    {
+      "name": "libinhouse.a",
+      "version": "",
+      "isDev": null,
+      "isDirect": true,
+      "path": "libinhouse.a",
+      "uncheckedReason": "binary-unknown"
+    },
+    {
+      "name": "libmd",
+      "version": "",
+      "isDev": null,
+      "isDirect": true,
+      "path": "libmd.a",
+      "uncheckedReason": "binary-no-version"
+    },
+    {
+      "name": "lua",
+      "version": "5.0.3",
+      "isDev": null,
+      "isDirect": true,
+      "path": "liblua.a",
+      "evidence": "medium",
+      "evidenceSources": [
+        "lapi.c.o: \"Lua 5.0.3\""
+      ]
+    },
+    {
+      "name": "lzo",
+      "version": "1.08",
+      "isDev": null,
+      "isDirect": true,
+      "path": "liblzo.a",
+      "evidence": "strong",
+      "evidenceSources": [
+        "lzo_util.c.o: \"1.08\"",
+        "lzo_version() = 0x1080"
+      ]
+    },
+    {
+      "name": "mariadb-connector-c",
+      "version": "3.4.11",
+      "isDev": null,
+      "isDirect": true,
+      "path": "libmariadb.a",
+      "evidence": "strong",
+      "evidenceSources": [
+        "mariadb_lib.c.o: \"3.4.11\"",
+        "mysql_get_client_version() = 0x76cb"
+      ]
+    },
+    {
+      "name": "openssl",
+      "version": "3.5.9",
+      "isDev": null,
+      "isDirect": true,
+      "path": "libcrypto.a",
+      "evidence": "strong",
+      "evidenceSources": [
+        "libcrypto-lib-cversion.o: \"OpenSSL 3.5.9 29 Sep 2026\"",
+        "OpenSSL_version_num() = 0x30500090"
+      ]
+    },
+    {
+      "name": "python",
+      "version": "3.15.1",
+      "isDev": null,
+      "isDirect": true,
+      "path": "libpython.a",
+      "evidence": "strong",
+      "evidenceSources": [
+        "getversion.c.o: \"3.15.1\"",
+        "getbuildinfo.c.o: \"tags/v3.15.1\"",
+        "Py_Version = 0x30f01f0"
+      ]
+    },
+    {
+      "name": "sdl",
+      "version": "3.4.18",
+      "isDev": null,
+      "isDirect": true,
+      "path": "libSDL3.a",
+      "evidence": "strong",
+      "evidenceSources": [
+        "SDL.c.o: \"SDL-release-3.4.18-\"",
+        "SDL_GetVersion_REAL() = 0x2dd672"
+      ]
+    },
+    {
+      "name": "zlib",
+      "version": "1.4",
+      "isDev": null,
+      "isDirect": true,
+      "path": "libz.a",
+      "evidence": "strong",
+      "evidenceSources": [
+        "inftrees.c.o: \"inflate 1.4 Copyright\"",
+        "zutil.c.o: \"1.4\""
+      ]
+    },
+    {
+      "name": "zlib-ng",
+      "version": "2.2.5",
+      "isDev": null,
+      "isDirect": true,
+      "path": "libpython.a",
+      "evidence": "medium",
+      "evidenceSources": [
+        "zutil.c.o: \"zlib-ng 2.2.5\""
+      ]
+    },
+    {
+      "name": "zstd",
+      "version": "1.6.0",
+      "isDev": null,
+      "isDirect": true,
+      "path": "libzstd.a",
+      "evidence": "strong",
+      "evidenceSources": [
+        "zstd_common.c.o: \"1.6.0\"",
+        "ZSTD_versionNumber() = 0x2968"
+      ]
+    }
+  ]
+}

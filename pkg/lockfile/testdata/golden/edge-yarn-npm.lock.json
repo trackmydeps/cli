@@ -1,0 +1,16 @@
+[
+    {
+        "ecosystem": "npm",
+        "name": "@types/node",
+        "version": "17.0.4",
+        "isDev": null,
+        "isDirect": null
+    },
+    {
+        "ecosystem": "npm",
+        "name": "ajv",
+        "version": "8.11.0",
+        "isDev": null,
+        "isDirect": null
+    }
+]

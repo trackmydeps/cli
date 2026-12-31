@@ -1,0 +1,10 @@
+{
+  "name": "app",
+  "private": true,
+  "packageManager": "yarn@4.9.2",
+  "dependencies": {
+    "bar": "file:./bar",
+    "foo": "link:./foo",
+    "lodash": "portal:./vendor/lodash"
+  }
+}

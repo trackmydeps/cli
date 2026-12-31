@@ -1,0 +1,30 @@
+[
+    {
+        "ecosystem": "Go",
+        "name": "stdlib",
+        "version": "1.22.3",
+        "isDev": null,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "Go",
+        "name": "example.com/b",
+        "version": "v1.2.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "Go",
+        "name": "example.com/c2",
+        "version": "v0.1.0",
+        "isDev": null,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "Go",
+        "name": "example.com/d",
+        "version": "v2.0.0+incompatible",
+        "isDev": null,
+        "isDirect": false
+    }
+]

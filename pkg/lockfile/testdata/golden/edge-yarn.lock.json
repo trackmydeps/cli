@@ -1,0 +1,51 @@
+[
+    {
+        "ecosystem": "npm",
+        "name": "@babel/core",
+        "version": "7.2.0",
+        "isDev": false,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "npm",
+        "name": "@babel/types",
+        "version": "7.2.0",
+        "isDev": false,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "npm",
+        "name": "debug",
+        "version": "4.3.4",
+        "isDev": false,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "npm",
+        "name": "ms",
+        "version": "2.1.2",
+        "isDev": false,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "npm",
+        "name": "fsevents",
+        "version": "2.3.3",
+        "isDev": false,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "npm",
+        "name": "lodash",
+        "version": "4.17.15",
+        "isDev": false,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "npm",
+        "name": "jest",
+        "version": "29.7.0",
+        "isDev": true,
+        "isDirect": true
+    }
+]

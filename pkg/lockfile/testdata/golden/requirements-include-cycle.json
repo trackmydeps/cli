@@ -1,0 +1,58 @@
+[
+    {
+        "ecosystem": "PyPI",
+        "name": "Django",
+        "version": "3.2.0",
+        "isDev": false,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "requests",
+        "version": "2.25.0",
+        "isDev": false,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "PyYAML",
+        "version": "5.3",
+        "isDev": false,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "urllib3",
+        "version": "",
+        "isDev": false,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "flask",
+        "version": "",
+        "isDev": false,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "click",
+        "version": "",
+        "isDev": false,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "Jinja2",
+        "version": "2.11.2",
+        "isDev": false,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "flake8",
+        "version": "3.7.0",
+        "isDev": true,
+        "isDirect": true
+    }
+]

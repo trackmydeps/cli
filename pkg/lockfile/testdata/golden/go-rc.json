@@ -1,0 +1,10 @@
+[
+    {
+        "ecosystem": "Go",
+        "name": "stdlib",
+        "version": "1.21.0-rc.1",
+        "isDev": null,
+        "isDirect": true,
+        "informational": true
+    }
+]

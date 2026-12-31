@@ -1,0 +1,776 @@
+[
+    {
+        "name": "cemu",
+        "dir": "real/cemu",
+        "expected": [
+            {
+                "name": "pugixml",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "f116e96adc14724101579838bd227b6ebb766d4a"
+            },
+            {
+                "name": "zlib",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "f116e96adc14724101579838bd227b6ebb766d4a"
+            },
+            {
+                "name": "zstd",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "f116e96adc14724101579838bd227b6ebb766d4a"
+            },
+            {
+                "name": "libzip",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "f116e96adc14724101579838bd227b6ebb766d4a"
+            },
+            {
+                "name": "rapidjson",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "f116e96adc14724101579838bd227b6ebb766d4a"
+            },
+            {
+                "name": "sdl3",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "f116e96adc14724101579838bd227b6ebb766d4a"
+            },
+            {
+                "name": "boost-tokenizer",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "f116e96adc14724101579838bd227b6ebb766d4a"
+            },
+            {
+                "name": "boost-container",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "f116e96adc14724101579838bd227b6ebb766d4a"
+            },
+            {
+                "name": "boost-program-options",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "f116e96adc14724101579838bd227b6ebb766d4a"
+            },
+            {
+                "name": "boost-nowide",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "f116e96adc14724101579838bd227b6ebb766d4a"
+            },
+            {
+                "name": "boost-algorithm",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "f116e96adc14724101579838bd227b6ebb766d4a"
+            },
+            {
+                "name": "boost-optional",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "f116e96adc14724101579838bd227b6ebb766d4a"
+            },
+            {
+                "name": "boost-signals2",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "f116e96adc14724101579838bd227b6ebb766d4a"
+            },
+            {
+                "name": "boost-ptr-container",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "f116e96adc14724101579838bd227b6ebb766d4a"
+            },
+            {
+                "name": "boost-static-string",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "f116e96adc14724101579838bd227b6ebb766d4a"
+            },
+            {
+                "name": "boost-random",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "f116e96adc14724101579838bd227b6ebb766d4a"
+            },
+            {
+                "name": "fmt",
+                "version": ">=12.1.0",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "f116e96adc14724101579838bd227b6ebb766d4a"
+            },
+            {
+                "name": "libpng",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "f116e96adc14724101579838bd227b6ebb766d4a"
+            },
+            {
+                "name": "glm",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "f116e96adc14724101579838bd227b6ebb766d4a"
+            },
+            {
+                "name": "glslang",
+                "version": "15.1.0",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "wxwidgets",
+                "version": "3.3.3",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "openssl",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "f116e96adc14724101579838bd227b6ebb766d4a"
+            },
+            {
+                "name": "curl",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "f116e96adc14724101579838bd227b6ebb766d4a"
+            },
+            {
+                "name": "dbus",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "f116e96adc14724101579838bd227b6ebb766d4a"
+            },
+            {
+                "name": "tiff",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "f116e96adc14724101579838bd227b6ebb766d4a"
+            },
+            {
+                "name": "libusb",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "f116e96adc14724101579838bd227b6ebb766d4a"
+            }
+        ]
+    },
+    {
+        "name": "descent3",
+        "dir": "real/descent3",
+        "expected": [
+            {
+                "name": "cpp-httplib",
+                "version": ">=0.23.0",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "9a5dfef5d1a0438a7d24856a85bd60f309d355e9"
+            },
+            {
+                "name": "glm",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "9a5dfef5d1a0438a7d24856a85bd60f309d355e9"
+            },
+            {
+                "name": "gtest",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "9a5dfef5d1a0438a7d24856a85bd60f309d355e9"
+            },
+            {
+                "name": "plog",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "9a5dfef5d1a0438a7d24856a85bd60f309d355e9"
+            },
+            {
+                "name": "sdl3",
+                "version": "3.2.6",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "libxcrypt",
+                "version": ">=4.4.38",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "9a5dfef5d1a0438a7d24856a85bd60f309d355e9"
+            },
+            {
+                "name": "zlib",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "9a5dfef5d1a0438a7d24856a85bd60f309d355e9"
+            }
+        ]
+    },
+    {
+        "name": "google-cloud-cpp-oldest",
+        "dir": "real/google-cloud-cpp-oldest",
+        "expected": [
+            {
+                "name": "abseil",
+                "version": "20250127.1",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "grpc",
+                "version": "1.71.0",
+                "isDev": true,
+                "isDirect": true
+            },
+            {
+                "name": "protobuf",
+                "version": "5.29.5",
+                "isDev": true,
+                "isDirect": true
+            },
+            {
+                "name": "opentelemetry-cpp",
+                "version": "1.22.0",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "nlohmann-json",
+                "version": ">=3.9.1",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "6d9ed568117dd958c543b3ab8d3ed692965cac34"
+            },
+            {
+                "name": "benchmark",
+                "version": "1.9.4",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "gtest",
+                "version": "1.17.0",
+                "isDev": true,
+                "isDirect": true
+            },
+            {
+                "name": "utf8-range",
+                "version": "5.29.5",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "re2",
+                "version": "2025-08-12",
+                "isDev": false,
+                "isDirect": true
+            }
+        ]
+    },
+    {
+        "name": "kicad",
+        "dir": "real/kicad",
+        "expected": [
+            {
+                "name": "boost-algorithm",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "boost-bimap",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "boost-filesystem",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "boost-functional",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "boost-graph",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "boost-iterator",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "boost-locale",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "boost-math",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "boost-optional",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "boost-property-tree",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "boost-ptr-container",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "boost-random",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "boost-range",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "boost-stacktrace",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "boost-test",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "boost-uuid",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "cairo",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "wxwidgets-34",
+                "version": "3.4.0-rc1",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "curl",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "gettext",
+                "version": "",
+                "isDev": true,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "harfbuzz",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "libiconv",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "libpng",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "glm",
+                "version": "0.9.9.8",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "opencascade",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "uncheckedReason": "vcpkg-registry"
+            },
+            {
+                "name": "opengl",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "python3",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "openssl",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "sqlite3",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "icu",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "ngspice",
+                "version": "47",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "libgit2",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "nng",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "protobuf",
+                "version": "6.33.4",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "zstd",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "vulkan-headers",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "glslang",
+                "version": "",
+                "isDev": true,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            },
+            {
+                "name": "spirv-tools",
+                "version": "",
+                "isDev": true,
+                "isDirect": true,
+                "baseline": "15b12b99a227d51e21c86dffd40385439eac87a0"
+            }
+        ]
+    },
+    {
+        "name": "embedded-config",
+        "dir": "edge/embedded-config",
+        "expected": [
+            {
+                "name": "zlib",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "3426db05b996481ca31e95fff3734cf23e0f51bc"
+            }
+        ]
+    },
+    {
+        "name": "features",
+        "dir": "edge/features",
+        "expected": [
+            {
+                "name": "fmt",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "3426db05b996481ca31e95fff3734cf23e0f51bc"
+            },
+            {
+                "name": "openssl",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "3426db05b996481ca31e95fff3734cf23e0f51bc"
+            },
+            {
+                "name": "curl",
+                "version": "8.3.0",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "sqlite3",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "3426db05b996481ca31e95fff3734cf23e0f51bc"
+            },
+            {
+                "name": "pkgconf",
+                "version": "",
+                "isDev": true,
+                "isDirect": true,
+                "baseline": "3426db05b996481ca31e95fff3734cf23e0f51bc"
+            }
+        ]
+    },
+    {
+        "name": "features-malformed",
+        "dir": "edge/features-malformed",
+        "expected": [
+            {
+                "name": "vcpkg.json",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "uncheckedReason": "vcpkg-malformed"
+            }
+        ]
+    },
+    {
+        "name": "foreign-default",
+        "dir": "edge/foreign-default",
+        "expected": [
+            {
+                "name": "zlib",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "uncheckedReason": "vcpkg-registry"
+            },
+            {
+                "name": "fmt",
+                "version": "10.0.0",
+                "isDev": false,
+                "isDirect": true
+            }
+        ]
+    },
+    {
+        "name": "malformed",
+        "dir": "edge/malformed",
+        "expected": [
+            {
+                "name": "vcpkg.json",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "uncheckedReason": "vcpkg-malformed"
+            }
+        ]
+    },
+    {
+        "name": "no-baseline",
+        "dir": "edge/no-baseline",
+        "expected": [
+            {
+                "name": "zlib",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "uncheckedReason": "vcpkg-no-baseline"
+            },
+            {
+                "name": "libpng",
+                "version": ">=1.6.37",
+                "isDev": false,
+                "isDirect": true,
+                "uncheckedReason": "vcpkg-no-baseline"
+            }
+        ]
+    },
+    {
+        "name": "objects",
+        "dir": "edge/objects",
+        "expected": [
+            {
+                "name": "zlib",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "3426db05b996481ca31e95fff3734cf23e0f51bc"
+            },
+            {
+                "name": "openssl",
+                "version": ">=3.0.8",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "3426db05b996481ca31e95fff3734cf23e0f51bc"
+            },
+            {
+                "name": "curl",
+                "version": "8.3.0",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "pkgconf",
+                "version": "",
+                "isDev": true,
+                "isDirect": true,
+                "baseline": "3426db05b996481ca31e95fff3734cf23e0f51bc"
+            },
+            {
+                "name": "boost-asio",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "3426db05b996481ca31e95fff3734cf23e0f51bc"
+            },
+            {
+                "name": "boost-system",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "3426db05b996481ca31e95fff3734cf23e0f51bc"
+            },
+            {
+                "name": "fmt",
+                "version": "10.1.1",
+                "isDev": false,
+                "isDirect": true
+            }
+        ]
+    },
+    {
+        "name": "registries",
+        "dir": "edge/registries",
+        "expected": [
+            {
+                "name": "zlib",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "3426db05b996481ca31e95fff3734cf23e0f51bc"
+            },
+            {
+                "name": "beicode",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "uncheckedReason": "vcpkg-registry"
+            },
+            {
+                "name": "beison-json",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "uncheckedReason": "vcpkg-registry"
+            },
+            {
+                "name": "sqlite3",
+                "version": ">=3.40.0",
+                "isDev": false,
+                "isDirect": true,
+                "baseline": "3426db05b996481ca31e95fff3734cf23e0f51bc"
+            }
+        ]
+    }
+]

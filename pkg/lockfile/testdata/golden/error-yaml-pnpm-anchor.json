@@ -1,0 +1,3 @@
+{
+    "error": "pnpm-lock.yaml has an anchor or a tag on line 1, which no lockfile writes."
+}

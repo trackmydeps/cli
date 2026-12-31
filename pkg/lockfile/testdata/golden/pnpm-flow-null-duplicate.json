@@ -1,0 +1,9 @@
+[
+    {
+        "ecosystem": "npm",
+        "name": "a",
+        "version": "1.0.0",
+        "isDev": true,
+        "isDirect": false
+    }
+]

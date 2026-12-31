@@ -1,0 +1,3 @@
+{
+    "error": "pnpm-lock.yaml has a sequence nested on one line (\"- - \") on line 4, which no lockfile writes."
+}

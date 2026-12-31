@@ -1,0 +1,7 @@
+lockfileVersion: '9.0'
+snapshots:
+  a@1.0.0:
+    dependencies: &d
+      b: 1.0.0
+  c@1.0.0:
+    dependencies: *d

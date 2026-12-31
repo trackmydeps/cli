@@ -1,0 +1,65 @@
+[
+    {
+        "ecosystem": "Packagist",
+        "name": "guzzlehttp/guzzle",
+        "version": "6.3.0",
+        "isDev": false,
+        "isDirect": null
+    },
+    {
+        "ecosystem": "Packagist",
+        "name": "guzzlehttp/promises",
+        "version": "1.5.3",
+        "isDev": false,
+        "isDirect": null
+    },
+    {
+        "ecosystem": "Packagist",
+        "name": "guzzlehttp/psr7",
+        "version": "1.9.1",
+        "isDev": false,
+        "isDirect": null
+    },
+    {
+        "ecosystem": "Packagist",
+        "name": "psr/http-message",
+        "version": "1.1",
+        "isDev": false,
+        "isDirect": null
+    },
+    {
+        "ecosystem": "Packagist",
+        "name": "ralouphie/getallheaders",
+        "version": "3.0.3",
+        "isDev": false,
+        "isDirect": null
+    },
+    {
+        "ecosystem": "Packagist",
+        "name": "symfony/polyfill-mbstring",
+        "version": "v1.43.0",
+        "isDev": false,
+        "isDirect": null
+    },
+    {
+        "ecosystem": "Packagist",
+        "name": "twig/twig",
+        "version": "v2.4.4",
+        "isDev": false,
+        "isDirect": null
+    },
+    {
+        "ecosystem": "Packagist",
+        "name": "symfony/polyfill-php72",
+        "version": "v1.31.0",
+        "isDev": true,
+        "isDirect": null
+    },
+    {
+        "ecosystem": "Packagist",
+        "name": "symfony/var-dumper",
+        "version": "v4.4.0",
+        "isDev": true,
+        "isDirect": null
+    }
+]

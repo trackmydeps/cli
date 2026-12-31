@@ -1,0 +1,4 @@
+{
+  "dependencies": ["zlib"],
+  "features": { "tls": { "description": "TLS support", "dependencies": "openssl" } }
+}

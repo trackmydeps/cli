@@ -1,0 +1,48 @@
+lockfileVersion: 6.0
+
+dependencies:
+  axios:
+    specifier: ^0.21.0
+    version: 0.21.0(debug@2.6.8)
+  old-lodash:
+    specifier: npm:lodash@4.17.15
+    version: /lodash@4.17.15
+  local:
+    specifier: link:../local
+    version: link:../local
+
+devDependencies:
+  debug:
+    specifier: 2.6.8
+    version: 2.6.8
+
+packages:
+
+  /axios@0.21.0(debug@2.6.8):
+    resolution: {integrity: sha512-x}
+    dependencies:
+      follow-redirects: 1.14.0(debug@2.6.8)
+    dev: false
+
+  /follow-redirects@1.14.0(debug@2.6.8):
+    resolution: {integrity: sha512-x}
+    peerDependencies:
+      debug: '*'
+
+  /debug@2.6.8:
+    resolution: {integrity: sha512-x}
+    dependencies:
+      ms: 2.0.0
+    dev: true
+
+  /ms@2.0.0:
+    resolution: {integrity: sha512-x}
+
+  /lodash@4.17.15:
+    resolution: {integrity: sha512-x}
+    dev: false
+
+  github.com/acme/thing/abc123:
+    resolution: {tarball: https://example.com/x.tgz}
+    name: thing
+    version: 1.0.0

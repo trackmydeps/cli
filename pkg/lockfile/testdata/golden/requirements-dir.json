@@ -1,0 +1,9 @@
+[
+    {
+        "ecosystem": "PyPI",
+        "name": "Pillow",
+        "version": "8.0.0",
+        "isDev": true,
+        "isDirect": true
+    }
+]

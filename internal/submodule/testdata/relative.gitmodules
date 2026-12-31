@@ -1,0 +1,9 @@
+[submodule "sibling"]
+	path = libs/sibling
+	url = ../sibling.git
+[submodule "nested"]
+	path = libs/nested
+	url = ./vendor/nested.git
+[submodule "two-up"]
+	path = libs/two-up
+	url = ../../other-group/lib

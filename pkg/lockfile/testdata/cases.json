@@ -1,0 +1,649 @@
+[
+  {
+    "name": "npm-v2",
+    "lockfile": "lockfiles/npm-v2/package-lock.json",
+    "manifest": "lockfiles/package.json"
+  },
+  {
+    "name": "npm-v2-no-manifest",
+    "lockfile": "lockfiles/npm-v2/package-lock.json",
+    "manifest": null
+  },
+  {
+    "name": "yarn-v1",
+    "lockfile": "lockfiles/yarn-v1/yarn.lock",
+    "manifest": "lockfiles/package.json"
+  },
+  {
+    "name": "yarn-v1-no-manifest",
+    "lockfile": "lockfiles/yarn-v1/yarn.lock",
+    "manifest": null
+  },
+  {
+    "name": "yarn-npm8",
+    "lockfile": "lockfiles/yarn-npm8/yarn.lock",
+    "manifest": "lockfiles/package.json"
+  },
+  {
+    "name": "yarn-npm8-no-manifest",
+    "lockfile": "lockfiles/yarn-npm8/yarn.lock",
+    "manifest": null
+  },
+  {
+    "name": "yarn-berry",
+    "lockfile": "lockfiles/yarn-berry/yarn.lock",
+    "manifest": "lockfiles/package.json"
+  },
+  {
+    "name": "yarn-berry-no-manifest",
+    "lockfile": "lockfiles/yarn-berry/yarn.lock",
+    "manifest": null
+  },
+  {
+    "name": "yarn-berry-local",
+    "lockfile": "lockfiles/yarn-berry-local/yarn.lock",
+    "manifest": "lockfiles/yarn-berry-local/package.json"
+  },
+  {
+    "name": "pnpm-v6",
+    "lockfile": "lockfiles/pnpm-v6/pnpm-lock.yaml",
+    "manifest": "lockfiles/package.json"
+  },
+  {
+    "name": "pnpm-v6-no-manifest",
+    "lockfile": "lockfiles/pnpm-v6/pnpm-lock.yaml",
+    "manifest": null
+  },
+  {
+    "name": "pnpm-v9",
+    "lockfile": "lockfiles/pnpm-v9/pnpm-lock.yaml",
+    "manifest": "lockfiles/package.json"
+  },
+  {
+    "name": "pnpm-v9-no-manifest",
+    "lockfile": "lockfiles/pnpm-v9/pnpm-lock.yaml",
+    "manifest": null
+  },
+  {
+    "name": "drupal",
+    "lockfile": "lockfiles/drupal/composer.lock",
+    "manifest": "lockfiles/drupal/composer.json"
+  },
+  {
+    "name": "drupal-no-manifest",
+    "lockfile": "lockfiles/drupal/composer.lock",
+    "manifest": null
+  },
+  {
+    "name": "old-deps-composer.lock",
+    "lockfile": "projects/old-deps/composer.lock",
+    "manifest": "projects/old-deps/composer.json"
+  },
+  {
+    "name": "old-deps-composer.lock-no-manifest",
+    "lockfile": "projects/old-deps/composer.lock",
+    "manifest": null
+  },
+  {
+    "name": "old-deps-package-lock.json",
+    "lockfile": "projects/old-deps/package-lock.json",
+    "manifest": "projects/old-deps/package.json"
+  },
+  {
+    "name": "old-deps-package-lock.json-no-manifest",
+    "lockfile": "projects/old-deps/package-lock.json",
+    "manifest": null
+  },
+  {
+    "name": "edge-composer.lock",
+    "lockfile": "edge/composer.lock",
+    "manifest": "edge/composer.json"
+  },
+  {
+    "name": "edge-composer.lock-no-manifest",
+    "lockfile": "edge/composer.lock",
+    "manifest": null
+  },
+  {
+    "name": "edge-package-lock.json",
+    "lockfile": "edge/package-lock.json",
+    "manifest": "edge/package.json"
+  },
+  {
+    "name": "edge-package-lock.json-no-manifest",
+    "lockfile": "edge/package-lock.json",
+    "manifest": null
+  },
+  {
+    "name": "edge-yarn.lock",
+    "lockfile": "edge/yarn.lock",
+    "manifest": "edge/package.json"
+  },
+  {
+    "name": "edge-yarn-npm.lock",
+    "lockfile": "edge/yarn-npm.lock",
+    "filename": "yarn.lock",
+    "manifest": null
+  },
+  {
+    "name": "edge-yarn.lock-no-manifest",
+    "lockfile": "edge/yarn.lock",
+    "manifest": null
+  },
+  {
+    "name": "edge-pnpm",
+    "lockfile": "edge-pnpm/pnpm-lock.yaml",
+    "manifest": null
+  },
+  {
+    "name": "error-composer.lock",
+    "lockfile": "errors/composer.lock",
+    "manifest": null
+  },
+  {
+    "name": "error-package-lock.json",
+    "lockfile": "errors/package-lock.json",
+    "manifest": null
+  },
+  {
+    "name": "error-pnpm-lock.yaml",
+    "lockfile": "errors/pnpm-lock.yaml",
+    "manifest": null
+  },
+  {
+    "name": "error-yarn.lock",
+    "lockfile": "errors/yarn.lock",
+    "manifest": null
+  },
+  {
+    "name": "broken-composer.lock",
+    "lockfile": "broken/composer.lock",
+    "manifest": null
+  },
+  {
+    "name": "broken-pnpm-lock.yaml",
+    "lockfile": "broken/pnpm-lock.yaml",
+    "manifest": null
+  },
+  {
+    "name": "broken-manifest",
+    "lockfile": "edge/composer.lock",
+    "manifest": "broken/composer.lock"
+  },
+  {
+    "name": "requirements",
+    "lockfile": "ecosystems/requirements/requirements.txt",
+    "manifest": null,
+    "includes": {
+      "common.txt": "ecosystems/requirements/common.txt"
+    }
+  },
+  {
+    "name": "requirements-no-includes",
+    "lockfile": "ecosystems/requirements/requirements.txt",
+    "manifest": null
+  },
+  {
+    "name": "requirements-dev",
+    "lockfile": "ecosystems/requirements/requirements-dev.txt",
+    "manifest": null
+  },
+  {
+    "name": "requirements-dir",
+    "lockfile": "ecosystems/requirements/requirements/test.txt",
+    "manifest": null,
+    "filename": "requirements/test.txt"
+  },
+  {
+    "name": "requirements-include-cycle",
+    "lockfile": "ecosystems/requirements/requirements.txt",
+    "manifest": null,
+    "includes": {
+      "common.txt": "edge-ecosystems/common.txt",
+      "sub/lint-tools.txt": "edge-ecosystems/sub/lint-tools.txt"
+    }
+  },
+  {
+    "name": "requirements-backslash-comment",
+    "lockfile": "edge-ecosystems/requirements-backslash.txt",
+    "manifest": null,
+    "filename": "requirements.txt"
+  },
+  {
+    "name": "requirements-bom",
+    "lockfile": "edge-ecosystems/requirements-bom.txt",
+    "manifest": null,
+    "filename": "requirements.txt",
+    "includes": {
+      "common.txt": "edge-ecosystems/common-bom.txt"
+    }
+  },
+  {
+    "name": "gemfile-bom",
+    "lockfile": "edge-ecosystems/Gemfile-bom.lock",
+    "manifest": null,
+    "filename": "Gemfile.lock"
+  },
+  {
+    "name": "package-lock-bom-manifest",
+    "lockfile": "projects/old-deps/package-lock.json",
+    "manifest": "edge-ecosystems/package-bom.json"
+  },
+  {
+    "name": "poetry-bom-manifest",
+    "lockfile": "ecosystems/poetry/poetry.lock",
+    "manifest": "edge-ecosystems/pyproject-bom.toml"
+  },
+  {
+    "name": "pnpm-bom",
+    "lockfile": "edge-pnpm/pnpm-lock-bom.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "pnpm-boot",
+    "lockfile": "lockfiles/pnpm-boot/pnpm-lock.yaml",
+    "manifest": null
+  },
+  {
+    "name": "pnpm-boot-only",
+    "lockfile": "edge-pnpm/boot-only.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "pnpm-long-peer-keys",
+    "lockfile": "edge-pnpm/long-peer-keys.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "pnpm-ampersand-star-in-text",
+    "lockfile": "edge-pnpm/ampersand-star-in-text.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "pnpm-boot-crlf",
+    "lockfile": "edge-pnpm/boot-crlf.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "pnpm-boot-prefix",
+    "lockfile": "edge-pnpm/boot-prefix.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "pnpm-empty-refs",
+    "lockfile": "edge-pnpm/empty-refs.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "pnpm-flow-null-duplicate",
+    "lockfile": "edge-pnpm/flow-null-duplicate.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-broken-second",
+    "lockfile": "errors-yaml/pnpm-broken-second.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-comments-only",
+    "lockfile": "errors-yaml/pnpm-comments-only.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-deep-cr",
+    "lockfile": "errors-yaml/pnpm-deep-cr.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-deep-second",
+    "lockfile": "errors-yaml/pnpm-deep-second.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-duplicate-flow-key",
+    "lockfile": "errors-yaml/pnpm-duplicate-flow-key.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-duplicate-key",
+    "lockfile": "errors-yaml/pnpm-duplicate-key.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-empty-first",
+    "lockfile": "errors-yaml/pnpm-empty-first.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-empty",
+    "lockfile": "errors-yaml/pnpm-empty.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-quoted-marker",
+    "lockfile": "errors-yaml/pnpm-quoted-marker.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-three-after-comment",
+    "lockfile": "errors-yaml/pnpm-three-after-comment.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-three-documents",
+    "lockfile": "errors-yaml/pnpm-three-documents.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-v5-second",
+    "lockfile": "errors-yaml/pnpm-v5-second.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-yarn-duplicate-key",
+    "lockfile": "errors-yaml/yarn-duplicate-key.lock",
+    "manifest": null,
+    "filename": "yarn.lock"
+  },
+  {
+    "name": "error-yaml-yarn-two-documents",
+    "lockfile": "errors-yaml/yarn-two-documents.lock",
+    "manifest": null,
+    "filename": "yarn.lock"
+  },
+  {
+    "name": "poetry",
+    "lockfile": "ecosystems/poetry/poetry.lock",
+    "manifest": "ecosystems/poetry/pyproject.toml"
+  },
+  {
+    "name": "poetry-no-manifest",
+    "lockfile": "ecosystems/poetry/poetry.lock",
+    "manifest": null
+  },
+  {
+    "name": "poetry-legacy",
+    "lockfile": "edge-ecosystems/poetry-legacy.lock",
+    "manifest": null,
+    "filename": "poetry.lock"
+  },
+  {
+    "name": "poetry-bare",
+    "lockfile": "edge-ecosystems/poetry-bare.lock",
+    "manifest": "edge-ecosystems/pyproject.toml",
+    "filename": "poetry.lock"
+  },
+  {
+    "name": "poetry-bare-no-manifest",
+    "lockfile": "edge-ecosystems/poetry-bare.lock",
+    "manifest": null,
+    "filename": "poetry.lock"
+  },
+  {
+    "name": "uv",
+    "lockfile": "ecosystems/uv/uv.lock",
+    "manifest": "ecosystems/uv/pyproject.toml"
+  },
+  {
+    "name": "uv-fan-out",
+    "lockfile": "edge-ecosystems/uv-fan-out.lock",
+    "manifest": null,
+    "filename": "uv.lock"
+  },
+  {
+    "name": "pipfile",
+    "lockfile": "ecosystems/pipenv/Pipfile.lock",
+    "manifest": "ecosystems/pipenv/Pipfile"
+  },
+  {
+    "name": "pipfile-no-manifest",
+    "lockfile": "ecosystems/pipenv/Pipfile.lock",
+    "manifest": null
+  },
+  {
+    "name": "go",
+    "lockfile": "ecosystems/go/go.mod",
+    "manifest": null
+  },
+  {
+    "name": "go-replace",
+    "lockfile": "edge-ecosystems/go-replace.mod",
+    "manifest": null,
+    "filename": "go.mod"
+  },
+  {
+    "name": "go-rc",
+    "lockfile": "edge-ecosystems/go-rc.mod",
+    "manifest": null,
+    "filename": "go.mod"
+  },
+  {
+    "name": "cargo",
+    "lockfile": "ecosystems/cargo/Cargo.lock",
+    "manifest": "ecosystems/cargo/Cargo.toml"
+  },
+  {
+    "name": "cargo-no-manifest",
+    "lockfile": "ecosystems/cargo/Cargo.lock",
+    "manifest": null
+  },
+  {
+    "name": "cargo-broken",
+    "lockfile": "edge-ecosystems/broken-cargo.lock",
+    "manifest": null,
+    "filename": "Cargo.lock"
+  },
+  {
+    "name": "gemfile",
+    "lockfile": "ecosystems/bundler/Gemfile.lock",
+    "manifest": null
+  },
+  {
+    "name": "gemfile-platforms",
+    "lockfile": "edge-ecosystems/Gemfile.lock",
+    "manifest": null
+  },
+  {
+    "name": "nuget",
+    "lockfile": "ecosystems/nuget/packages.lock.json",
+    "manifest": null
+  },
+  {
+    "name": "gradle",
+    "lockfile": "ecosystems/gradle/gradle.lockfile",
+    "manifest": null
+  },
+  {
+    "name": "gradle-crlf",
+    "lockfile": "edge-ecosystems/gradle.lockfile",
+    "manifest": null
+  },
+  {
+    "name": "error-yaml-pnpm-sequence-on-one-line",
+    "lockfile": "errors-yaml/pnpm-sequence-on-one-line.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-quoted-over-lines",
+    "lockfile": "errors-yaml/pnpm-quoted-over-lines.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-plain-over-lines",
+    "lockfile": "errors-yaml/pnpm-plain-over-lines.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-indented-first-line",
+    "lockfile": "errors-yaml/pnpm-indented-first-line.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-anchor",
+    "lockfile": "errors-yaml/pnpm-anchor.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-tag",
+    "lockfile": "errors-yaml/pnpm-tag.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-flow-never-closed",
+    "lockfile": "errors-yaml/pnpm-flow-never-closed.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-block-header",
+    "lockfile": "errors-yaml/pnpm-block-header.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-alias",
+    "lockfile": "errors-yaml/pnpm-alias.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-alias-in-flow",
+    "lockfile": "errors-yaml/pnpm-alias-in-flow.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-scalar-anchor-in-flow",
+    "lockfile": "errors-yaml/pnpm-scalar-anchor-in-flow.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-scalar-alias",
+    "lockfile": "errors-yaml/pnpm-scalar-alias.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-alias-in-later-flow",
+    "lockfile": "errors-yaml/pnpm-alias-in-later-flow.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-deep-flow-line",
+    "lockfile": "errors-yaml/pnpm-deep-flow-line.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-deep-after-block",
+    "lockfile": "errors-yaml/pnpm-deep-after-block.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-yarn-deep-text",
+    "lockfile": "errors-yaml/yarn-deep-text.lock",
+    "manifest": null,
+    "filename": "yarn.lock"
+  },
+  {
+    "name": "pnpm-block-scalars",
+    "lockfile": "edge-pnpm/block-scalars.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yarn-empty-key",
+    "lockfile": "errors/yarn-empty-key.lock",
+    "manifest": null,
+    "filename": "yarn.lock"
+  },
+  {
+    "name": "error-yarn-empty-descriptor",
+    "lockfile": "errors/yarn-empty-descriptor.lock",
+    "manifest": null,
+    "filename": "yarn.lock"
+  },
+  {
+    "name": "error-yarn-berry-empty-descriptor",
+    "lockfile": "errors/yarn-berry-empty-descriptor.lock",
+    "manifest": null,
+    "filename": "yarn.lock"
+  },
+  {
+    "name": "error-yarn-berry-empty-resolution",
+    "lockfile": "errors/yarn-berry-empty-resolution.lock",
+    "manifest": null,
+    "filename": "yarn.lock"
+  },
+  {
+    "name": "edge-pnpm-merge-keys",
+    "lockfile": "edge-pnpm/merge-keys.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-numeric-key",
+    "lockfile": "errors-yaml/pnpm-numeric-key.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-bool-key",
+    "lockfile": "errors-yaml/pnpm-bool-key.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-flow-float-key",
+    "lockfile": "errors-yaml/pnpm-flow-float-key.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-pnpm-merge-scalar",
+    "lockfile": "errors-yaml/pnpm-merge-scalar.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  },
+  {
+    "name": "error-yaml-yarn-float-key",
+    "lockfile": "errors-yaml/yarn-float-key.lock",
+    "manifest": null,
+    "filename": "yarn.lock"
+  },
+  {
+    "name": "error-yaml-pnpm-flow-merge-scalar",
+    "lockfile": "errors-yaml/pnpm-flow-merge-scalar.yaml",
+    "manifest": null,
+    "filename": "pnpm-lock.yaml"
+  }
+]

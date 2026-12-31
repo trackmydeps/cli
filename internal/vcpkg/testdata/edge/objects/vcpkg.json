@@ -1,0 +1,21 @@
+{
+  "$comment": "string and object dependencies, minimums, overrides, host tools, Boost ports",
+  "name": "app",
+  "version": "1.0.0",
+  "builtin-baseline": "3426db05b996481ca31e95fff3734cf23e0f51bc",
+  "dependencies": [
+    "zlib",
+    { "name": "OpenSSL", "version>=": "3.0.8#1" },
+    { "name": "curl", "features": ["ssl"], "default-features": false },
+    { "name": "pkgconf", "host": true },
+    "boost-asio",
+    "boost-system",
+    "fmt",
+    "zlib"
+  ],
+  "overrides": [
+    { "name": "fmt", "version": "10.1.1", "port-version": 2 },
+    { "name": "libpng", "version": "1.6.39" },
+    { "name": "curl", "version-semver": "8.3.0#1" }
+  ]
+}

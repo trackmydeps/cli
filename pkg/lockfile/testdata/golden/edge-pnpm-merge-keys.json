@@ -1,0 +1,16 @@
+[
+    {
+        "ecosystem": "npm",
+        "name": "a",
+        "version": "1.0.0",
+        "isDev": false,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "npm",
+        "name": "b",
+        "version": "2.0.0",
+        "isDev": true,
+        "isDirect": false
+    }
+]

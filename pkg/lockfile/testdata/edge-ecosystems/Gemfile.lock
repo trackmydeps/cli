@@ -1,0 +1,24 @@
+GEM
+  remote: https://rubygems.org/
+  specs:
+    nokogiri (1.16.0-x86_64-linux)
+      racc (~> 1.4)
+    nokogiri (1.16.0-arm64-darwin)
+      racc (~> 1.4)
+    racc (1.7.3)
+
+GIT
+  remote: https://github.com/x/y.git
+  revision: abc
+  specs:
+    y (0.1.0)
+
+PLATFORMS
+  x86_64-linux
+
+DEPENDENCIES
+  nokogiri
+  y!
+
+CHECKSUMS
+  racc (1.7.3) sha256=abc

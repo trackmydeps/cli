@@ -1,0 +1,443 @@
+[
+    {
+        "ecosystem": "NuGet",
+        "name": "Microsoft.AspNetCore.Http",
+        "version": "2.1.0",
+        "isDev": null,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "Newtonsoft.Json",
+        "version": "12.0.1",
+        "isDev": null,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Text.Encodings.Web",
+        "version": "4.5.0",
+        "isDev": null,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "Microsoft.AspNetCore.Http.Abstractions",
+        "version": "2.1.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "Microsoft.AspNetCore.Http.Features",
+        "version": "2.1.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "Microsoft.AspNetCore.WebUtilities",
+        "version": "2.1.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "Microsoft.Extensions.DependencyInjection.Abstractions",
+        "version": "2.1.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "Microsoft.Extensions.ObjectPool",
+        "version": "2.1.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "Microsoft.Extensions.Options",
+        "version": "2.1.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "Microsoft.Extensions.Primitives",
+        "version": "2.1.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "Microsoft.Net.Http.Headers",
+        "version": "2.1.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "Microsoft.NETCore.Platforms",
+        "version": "1.1.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "Microsoft.NETCore.Targets",
+        "version": "1.1.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "runtime.debian.8-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "runtime.fedora.23-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "runtime.fedora.24-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "runtime.native.System",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "runtime.native.System.Net.Http",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "runtime.native.System.Security.Cryptography.Apple",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "runtime.native.System.Security.Cryptography.OpenSsl",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "runtime.opensuse.13.2-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "runtime.opensuse.42.1-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.Apple",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "runtime.rhel.7-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "runtime.ubuntu.14.04-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "runtime.ubuntu.16.04-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "runtime.ubuntu.16.10-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Buffers",
+        "version": "4.5.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Collections",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Collections.Concurrent",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Diagnostics.Debug",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Diagnostics.DiagnosticSource",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Diagnostics.Tracing",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Globalization",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Globalization.Calendars",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Globalization.Extensions",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.IO",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.IO.FileSystem",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.IO.FileSystem.Primitives",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Linq",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Memory",
+        "version": "4.5.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Net.Http",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Net.Primitives",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Reflection",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Reflection.Primitives",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Resources.ResourceManager",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Runtime",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Runtime.CompilerServices.Unsafe",
+        "version": "4.5.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Runtime.Extensions",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Runtime.Handles",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Runtime.InteropServices",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Runtime.Numerics",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Security.Cryptography.Algorithms",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Security.Cryptography.Cng",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Security.Cryptography.Csp",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Security.Cryptography.Encoding",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Security.Cryptography.OpenSsl",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Security.Cryptography.Primitives",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Security.Cryptography.X509Certificates",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Text.Encoding",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Threading",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "NuGet",
+        "name": "System.Threading.Tasks",
+        "version": "4.3.0",
+        "isDev": null,
+        "isDirect": false
+    }
+]

@@ -1,0 +1,6 @@
+[submodule "Extern/zlib"]
+	path = Extern/zlib
+	url = https://github.com/madler/zlib.git
+[submodule "Extern/openssl"]
+	path = Extern/openssl
+	url = https://github.com/openssl/openssl.git

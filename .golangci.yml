@@ -1,0 +1,22 @@
+version: "2"
+linters:
+  enable:
+    - errorlint
+    - misspell
+  exclusions:
+    paths:
+      - internal/yaml # a copy of gopkg.in/yaml.v3, kept close to upstream
+  settings:
+    errcheck:
+      # The CLI's writers remember a failed write, and the run then exits 3 (internal/cli, output).
+      exclude-functions:
+        - fmt.Fprint
+        - fmt.Fprintf
+        - fmt.Fprintln
+formatters:
+  enable:
+    - gofmt
+    - goimports
+  exclusions:
+    paths:
+      - internal/yaml

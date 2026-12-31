@@ -1,0 +1,1 @@
+{"require": {"monolog/monolog": "^1.10", "acme/both": "*"}, "require-dev": {"PHPUnit/PHPUnit": "^11"}}

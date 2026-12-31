@@ -1,0 +1,15 @@
+﻿{
+  "name": "fixture-app",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "axios": "0.21.0",
+    "debug": "2.6.8",
+    "lodash": "4.17.4",
+    "old-lodash": "npm:lodash@4.17.15"
+  },
+  "devDependencies": {
+    "minimist": "0.0.8",
+    "mkdirp": "0.5.1"
+  }
+}

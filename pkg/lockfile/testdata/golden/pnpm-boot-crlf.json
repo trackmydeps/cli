@@ -1,0 +1,79 @@
+[
+    {
+        "ecosystem": "npm",
+        "name": "@pnpm/exe.darwin-arm64",
+        "version": "12.4.2",
+        "isDev": false,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "npm",
+        "name": "@pnpm/exe.linux-x64",
+        "version": "12.4.2",
+        "isDev": false,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "npm",
+        "name": "pnpm",
+        "version": "12.4.2",
+        "isDev": false,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "npm",
+        "name": "cross-env",
+        "version": "7.0.3",
+        "isDev": true,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "npm",
+        "name": "cross-spawn",
+        "version": "7.1.2",
+        "isDev": true,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "npm",
+        "name": "isexe",
+        "version": "2.0.0",
+        "isDev": true,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "npm",
+        "name": "path-key",
+        "version": "3.1.1",
+        "isDev": true,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "npm",
+        "name": "reflect-metadata",
+        "version": "0.2.2",
+        "isDev": false,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "npm",
+        "name": "shebang-command",
+        "version": "2.0.0",
+        "isDev": true,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "npm",
+        "name": "shebang-regex",
+        "version": "3.0.0",
+        "isDev": true,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "npm",
+        "name": "which",
+        "version": "2.0.2",
+        "isDev": true,
+        "isDirect": false
+    }
+]

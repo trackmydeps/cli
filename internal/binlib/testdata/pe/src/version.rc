@@ -1,0 +1,32 @@
+// A version resource like the libraries' own (zlib's win32/zlib1.rc, OpenSSL's, FreeType's); mkdll.sh sets the
+// values with -D. Without VER_STR only the fixed numbers are written.
+#include <winver.h>
+
+VS_VERSION_INFO VERSIONINFO
+  FILEVERSION VER_COMMA
+  PRODUCTVERSION VER_COMMA
+  FILEFLAGSMASK VS_FFI_FILEFLAGSMASK
+  FILEFLAGS 0
+  FILEOS VOS__WINDOWS32
+  FILETYPE VFT_DLL
+  FILESUBTYPE 0
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904E4"
+    BEGIN
+#ifdef VER_STR
+      VALUE "FileVersion", VER_STR "\0"
+#endif
+      VALUE "OriginalFilename", ORIGINAL "\0"
+      VALUE "ProductName", PRODUCT "\0"
+#ifdef VER_STR
+      VALUE "ProductVersion", VER_STR "\0"
+#endif
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0409, 1252
+  END
+END

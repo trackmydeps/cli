@@ -1,0 +1,4 @@
+[wrap-git]
+directory = third_party/zlib
+url = https://github.com/madler/zlib.git
+revision = v1.3.1

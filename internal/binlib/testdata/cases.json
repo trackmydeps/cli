@@ -1,0 +1,454 @@
+[
+  {
+    "name": "the real folder: every library beside each other, duplicates, an import library, an in-house archive and a text file named .a",
+    "files": {
+      "freetype.lib": "freetype.lib",
+      "libSDL3.a": "libSDL3.a",
+      "libargon2.a": "libargon2.a",
+      "libcrypto.a": "libcrypto.a",
+      "libfreetype.a": "libfreetype.a",
+      "liblua.a": "liblua.a",
+      "liblualib.a": "liblualib.a",
+      "liblzo.a": "../synthetic/liblzo.a",
+      "liblzo2(1).a": "../synthetic/liblzo2.a",
+      "liblzo2.a": "../synthetic/liblzo2.a",
+      "libmariadb.a": "../synthetic/libmariadb.a",
+      "libmd.a": "libmd.a",
+      "libpython.a": "libpython.a",
+      "libssl(1).a": "libssl.a",
+      "libssl.a": "libssl.a",
+      "libz.a": "libz.a",
+      "libzstd.a": "libzstd.a",
+      "lzo2.lib": "../synthetic/lzo2.lib",
+      "python.lib": "python.lib"
+    },
+    "write": {
+      "libinhouse.a": "!\u003carch\u003e\nreadme.txt/     0           0     0     644     6         `\nhello\n",
+      "notes.a": "not an archive\n"
+    },
+    "expected": [
+      {
+        "dir": ".",
+        "toolchains": [
+          "Debian clang 19.1.7",
+          "GCC 16.2.0"
+        ],
+        "packages": [
+          {
+            "name": "argon2",
+            "version": "",
+            "path": "libargon2.a",
+            "uncheckedReason": "binary-no-version"
+          },
+          {
+            "name": "freetype",
+            "version": "",
+            "path": "freetype.lib",
+            "uncheckedReason": "binary-no-version"
+          },
+          {
+            "name": "libinhouse.a",
+            "version": "",
+            "path": "libinhouse.a",
+            "uncheckedReason": "binary-unknown"
+          },
+          {
+            "name": "libmd",
+            "version": "",
+            "path": "libmd.a",
+            "uncheckedReason": "binary-no-version"
+          },
+          {
+            "name": "lua",
+            "version": "5.0.3",
+            "path": "liblua.a",
+            "evidence": "medium",
+            "sources": [
+              "lapi.c.o: \"Lua 5.0.3\""
+            ]
+          },
+          {
+            "name": "lzo",
+            "version": "1.08",
+            "path": "liblzo.a",
+            "evidence": "strong",
+            "sources": [
+              "lzo_util.c.o: \"1.08\"",
+              "lzo_version() = 0x1080"
+            ]
+          },
+          {
+            "name": "mariadb-connector-c",
+            "version": "3.4.11",
+            "path": "libmariadb.a",
+            "evidence": "strong",
+            "sources": [
+              "mariadb_lib.c.o: \"3.4.11\"",
+              "mysql_get_client_version() = 0x76cb"
+            ]
+          },
+          {
+            "name": "openssl",
+            "version": "3.5.9",
+            "path": "libcrypto.a",
+            "evidence": "strong",
+            "sources": [
+              "libcrypto-lib-cversion.o: \"OpenSSL 3.5.9 29 Sep 2026\"",
+              "OpenSSL_version_num() = 0x30500090"
+            ]
+          },
+          {
+            "name": "python",
+            "version": "3.15.1",
+            "path": "libpython.a",
+            "evidence": "strong",
+            "sources": [
+              "getversion.c.o: \"3.15.1\"",
+              "getbuildinfo.c.o: \"tags/v3.15.1\"",
+              "Py_Version = 0x30f01f0"
+            ]
+          },
+          {
+            "name": "sdl",
+            "version": "3.4.18",
+            "path": "libSDL3.a",
+            "evidence": "strong",
+            "sources": [
+              "SDL.c.o: \"SDL-release-3.4.18-\"",
+              "SDL_GetVersion_REAL() = 0x2dd672"
+            ]
+          },
+          {
+            "name": "zlib",
+            "version": "1.4",
+            "path": "libz.a",
+            "evidence": "strong",
+            "sources": [
+              "inftrees.c.o: \"inflate 1.4 Copyright\"",
+              "zutil.c.o: \"1.4\""
+            ]
+          },
+          {
+            "name": "zlib-ng",
+            "version": "2.2.5",
+            "path": "libpython.a",
+            "evidence": "medium",
+            "sources": [
+              "zutil.c.o: \"zlib-ng 2.2.5\""
+            ]
+          },
+          {
+            "name": "zstd",
+            "version": "1.6.0",
+            "path": "libzstd.a",
+            "evidence": "strong",
+            "sources": [
+              "zstd_common.c.o: \"1.6.0\"",
+              "ZSTD_versionNumber() = 0x2968"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "libssl takes libcrypto's version in Extern/lib (capital E, any folder name)",
+    "files": {
+      "Extern/lib/libcrypto.a": "libcrypto.a",
+      "Extern/lib/libssl.a": "libssl.a"
+    },
+    "expected": [
+      {
+        "dir": "Extern/lib",
+        "toolchains": [
+          "GCC 16.2.0"
+        ],
+        "packages": [
+          {
+            "name": "openssl",
+            "version": "3.5.9",
+            "path": "libcrypto.a",
+            "evidence": "strong",
+            "sources": [
+              "libcrypto-lib-cversion.o: \"OpenSSL 3.5.9 29 Sep 2026\"",
+              "OpenSSL_version_num() = 0x30500090"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "libssl alone has no version",
+    "files": {
+      "lib/libssl.a": "libssl.a"
+    },
+    "expected": [
+      {
+        "dir": "lib",
+        "toolchains": [
+          "GCC 16.2.0"
+        ],
+        "packages": [
+          {
+            "name": "openssl",
+            "version": "",
+            "path": "libssl.a",
+            "uncheckedReason": "binary-no-version"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "freetype takes the version of the single freetype.h in the tree",
+    "files": {
+      "Extern/freetype/lib/libfreetype.a": "libfreetype.a"
+    },
+    "write": {
+      "Extern/freetype/include/freetype2/freetype/freetype.h": "#ifndef FREETYPE_H_\n#define FREETYPE_MAJOR  2\n#define FREETYPE_MINOR  13\n#define FREETYPE_PATCH  3\n#endif\n"
+    },
+    "expected": [
+      {
+        "dir": "Extern/freetype/lib",
+        "toolchains": [
+          "Debian clang 19.1.7"
+        ],
+        "packages": [
+          {
+            "name": "freetype",
+            "version": "2.13.3",
+            "path": "libfreetype.a",
+            "evidence": "medium",
+            "sources": [
+              "Extern/freetype/include/freetype2/freetype/freetype.h: 2.13.3"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "two freetype.h with different versions give none",
+    "files": {
+      "lib/libfreetype.a": "libfreetype.a"
+    },
+    "write": {
+      "a/freetype/freetype.h": "#ifndef FREETYPE_H_\n#define FREETYPE_MAJOR  2\n#define FREETYPE_MINOR  13\n#define FREETYPE_PATCH  3\n#endif\n",
+      "b/freetype/freetype.h": "#ifndef FREETYPE_H_\n#define FREETYPE_MAJOR  2\n#define FREETYPE_MINOR  10\n#define FREETYPE_PATCH  0\n#endif\n"
+    },
+    "expected": [
+      {
+        "dir": "lib",
+        "toolchains": [
+          "Debian clang 19.1.7"
+        ],
+        "packages": [
+          {
+            "name": "freetype",
+            "version": "",
+            "path": "libfreetype.a",
+            "uncheckedReason": "binary-no-version"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "a header naming another version than the binary is a conflict",
+    "files": {
+      "lib/libz.a": "libz.a"
+    },
+    "write": {
+      "include/zlib.h": "#define ZLIB_VERSION \"1.3.1\"\n"
+    },
+    "expected": [
+      {
+        "dir": "lib",
+        "toolchains": [
+          "GCC 16.2.0"
+        ],
+        "packages": [
+          {
+            "name": "zlib",
+            "version": "",
+            "path": "libz.a",
+            "sources": [
+              "include/zlib.h: 1.3.1",
+              "inftrees.c.o: \"inflate 1.4 Copyright\""
+            ],
+            "uncheckedReason": "binary-version-conflict"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "the project's own build output and other ecosystems' folders are skipped, in any case",
+    "files": {
+      "Build/libzstd.a": "libzstd.a",
+      "build/libz.a": "libz.a",
+      "cmake-build-debug/libz.a": "libz.a",
+      "node_modules/x/libz.a": "libz.a",
+      "vendor/lib/liblzo2.a": "../synthetic/liblzo2.a"
+    },
+    "expected": [
+      {
+        "dir": "vendor/lib",
+        "toolchains": [
+          "Debian clang 19.1.7"
+        ],
+        "packages": [
+          {
+            "name": "lzo",
+            "version": "1.08",
+            "path": "liblzo2.a",
+            "evidence": "strong",
+            "sources": [
+              "lzo_util.c.o: \"1.08\"",
+              "lzo_version() = 0x1080"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "the stack-protected lzo_version of liblzo.a still reads 0x1080, and the MSVC lzo2.lib on its own",
+    "files": {
+      "gcc/liblzo.a": "../synthetic/liblzo.a",
+      "msvc/lzo2.lib": "../synthetic/lzo2.lib"
+    },
+    "expected": [
+      {
+        "dir": "gcc",
+        "toolchains": [
+          "GCC 16.2.0"
+        ],
+        "packages": [
+          {
+            "name": "lzo",
+            "version": "1.08",
+            "path": "liblzo.a",
+            "evidence": "strong",
+            "sources": [
+              "lzo_util.c.o: \"1.08\"",
+              "lzo_version() = 0x1080"
+            ]
+          }
+        ]
+      },
+      {
+        "dir": "msvc",
+        "packages": [
+          {
+            "name": "lzo",
+            "version": "1.08",
+            "path": "lzo2.lib",
+            "evidence": "strong",
+            "sources": [
+              "lzo_util.c.obj: \"1.08\"",
+              "lzo_version() = 0x1080"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "DLLs and executables named by their version resource (generated, testdata/pe): resource only, with an agreeing and a disagreeing string, fixed numbers where the library opts in and where it doesn't, an unknown executable left out",
+    "files": {
+      "bin/openssl.exe": "../pe/openssl.exe",
+      "bin/tool.exe": "../pe/tool.exe",
+      "both/zlib1.dll": "../pe/zlib1-both.dll",
+      "differs/zlib1.dll": "../pe/zlib1-differs.dll",
+      "fixed/freetype.dll": "../pe/freetype.dll",
+      "only/zlib1.dll": "../pe/zlib1.dll",
+      "py/python313.dll": "../pe/python313.dll"
+    },
+    "expected": [
+      {
+        "dir": "bin",
+        "packages": [
+          {
+            "name": "openssl",
+            "version": "3.0.15",
+            "path": "openssl.exe",
+            "evidence": "medium",
+            "sources": [
+              "openssl.exe: ProductVersion \"3.0.15\""
+            ]
+          }
+        ]
+      },
+      {
+        "dir": "both",
+        "packages": [
+          {
+            "name": "zlib",
+            "version": "1.3.1",
+            "path": "zlib1.dll",
+            "evidence": "strong",
+            "sources": [
+              "zlib1.dll: \"deflate 1.3.1 Copyright\"",
+              "zlib1.dll: ProductVersion \"1.3.1\""
+            ]
+          }
+        ]
+      },
+      {
+        "dir": "differs",
+        "packages": [
+          {
+            "name": "zlib",
+            "version": "1.3.1",
+            "path": "zlib1.dll",
+            "evidence": "medium",
+            "sources": [
+              "zlib1.dll: \"deflate 1.3.1 Copyright\""
+            ]
+          }
+        ]
+      },
+      {
+        "dir": "fixed",
+        "packages": [
+          {
+            "name": "freetype",
+            "version": "2.13.3",
+            "path": "freetype.dll",
+            "evidence": "medium",
+            "sources": [
+              "freetype.dll: fixed:ProductVersion \"2.13.3.0\""
+            ]
+          }
+        ]
+      },
+      {
+        "dir": "only",
+        "packages": [
+          {
+            "name": "zlib",
+            "version": "1.3.1",
+            "path": "zlib1.dll",
+            "evidence": "medium",
+            "sources": [
+              "zlib1.dll: ProductVersion \"1.3.1\""
+            ]
+          }
+        ]
+      },
+      {
+        "dir": "py",
+        "packages": [
+          {
+            "name": "python",
+            "version": "",
+            "path": "python313.dll",
+            "uncheckedReason": "binary-no-version"
+          }
+        ]
+      }
+    ]
+  }
+]

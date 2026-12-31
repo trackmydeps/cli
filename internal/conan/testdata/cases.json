@@ -1,0 +1,1186 @@
+[
+    {
+        "name": "cci-libcurl conanfile.py",
+        "file": "real/cci-libcurl/conanfile.py",
+        "expected": [
+            {
+                "name": "openssl",
+                "version": "[>=3 <4]",
+                "isDev": false,
+                "isDirect": true,
+                "uncheckedReason": "conan-range"
+            },
+            {
+                "name": "libressl",
+                "version": "[>=3.5 <4]",
+                "isDev": false,
+                "isDirect": true,
+                "uncheckedReason": "conan-range"
+            },
+            {
+                "name": "wolfssl",
+                "version": "[>=5.6.6 <6]",
+                "isDev": false,
+                "isDirect": true,
+                "uncheckedReason": "conan-range"
+            },
+            {
+                "name": "mbedtls",
+                "version": "3.5.0",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "openldap",
+                "version": "[>=2.6 <3]",
+                "isDev": false,
+                "isDirect": true,
+                "uncheckedReason": "conan-range"
+            },
+            {
+                "name": "libnghttp2",
+                "version": "[>=1.59.0 <2]",
+                "isDev": false,
+                "isDirect": true,
+                "uncheckedReason": "conan-range"
+            },
+            {
+                "name": "libssh2",
+                "version": "[>=1.11.0 <2]",
+                "isDev": false,
+                "isDirect": true,
+                "uncheckedReason": "conan-range"
+            },
+            {
+                "name": "zlib",
+                "version": "[>=1.2.11 <2]",
+                "isDev": false,
+                "isDirect": true,
+                "uncheckedReason": "conan-range"
+            },
+            {
+                "name": "brotli",
+                "version": "[>=1.1.1 <2]",
+                "isDev": false,
+                "isDirect": true,
+                "uncheckedReason": "conan-range"
+            },
+            {
+                "name": "zstd",
+                "version": "[~1.5]",
+                "isDev": false,
+                "isDirect": true,
+                "uncheckedReason": "conan-range"
+            },
+            {
+                "name": "c-ares",
+                "version": "[>=1.27 <2]",
+                "isDev": false,
+                "isDirect": true,
+                "uncheckedReason": "conan-range"
+            },
+            {
+                "name": "libpsl",
+                "version": "0.21.1",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "libidn2",
+                "version": "2.3.0",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "cmake",
+                "version": "[>=3.18]",
+                "isDev": true,
+                "isDirect": true,
+                "uncheckedReason": "conan-range"
+            },
+            {
+                "name": "ninja",
+                "version": "[>=1.10.2 <2]",
+                "isDev": true,
+                "isDirect": true,
+                "uncheckedReason": "conan-range"
+            },
+            {
+                "name": "libtool",
+                "version": "2.4.7",
+                "isDev": true,
+                "isDirect": true
+            },
+            {
+                "name": "pkgconf",
+                "version": "[>=2.2 <3]",
+                "isDev": true,
+                "isDirect": true,
+                "uncheckedReason": "conan-range"
+            },
+            {
+                "name": "gnu-config",
+                "version": "cci.20210814",
+                "isDev": true,
+                "isDirect": true
+            },
+            {
+                "name": "msys2",
+                "version": "cci.latest",
+                "isDev": true,
+                "isDirect": true
+            }
+        ]
+    },
+    {
+        "name": "examples2-conanfile-py conanfile.py",
+        "file": "real/examples2-conanfile-py/conanfile.py",
+        "expected": [
+            {
+                "name": "zlib",
+                "version": "1.3.1",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "cmake",
+                "version": "3.27.9",
+                "isDev": true,
+                "isDirect": true
+            }
+        ]
+    },
+    {
+        "name": "examples2-tool-requires conanfile.txt",
+        "file": "real/examples2-tool-requires/conanfile.txt",
+        "expected": [
+            {
+                "name": "zlib",
+                "version": "1.3.1",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "cmake",
+                "version": "3.27.9",
+                "isDev": true,
+                "isDirect": true
+            }
+        ]
+    },
+    {
+        "name": "plotjuggler conan.lock",
+        "file": "real/plotjuggler/conan.lock",
+        "expected": [
+            {
+                "name": "zstd",
+                "version": "1.5.7",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "zlib",
+                "version": "1.3.2",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "xz_utils",
+                "version": "5.4.5",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "vaapi",
+                "version": "system",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "util-linux-libuuid",
+                "version": "2.39.2",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "utfcpp",
+                "version": "4.0.1",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "tsl-robin-map",
+                "version": "1.4.0",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "sqlite3",
+                "version": "3.45.2",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "rapidjson",
+                "version": "cci.20230929",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "pybind11",
+                "version": "3.1.0",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "pugixml",
+                "version": "1.14",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "pocketfft",
+                "version": "0.0.0.cci.20240801",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "plotjuggler_sdk",
+                "version": "1.2.0",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "openssl",
+                "version": "3.6.5",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "nlohmann_json",
+                "version": "3.12.0",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "mpdecimal",
+                "version": "2.5.1",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "minizip",
+                "version": "1.2.13",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "mcap",
+                "version": "2.1.3",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "lz4",
+                "version": "1.10.0",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "luau",
+                "version": "0.747",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "linux-headers-generic",
+                "version": "6.5.9",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "libxcrypt",
+                "version": "4.4.36",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "libpng",
+                "version": "1.6.59",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "libpciaccess",
+                "version": "0.17",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "libjpeg-turbo",
+                "version": "3.2.0",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "libiconv",
+                "version": "1.17",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "libffi",
+                "version": "3.4.4",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "libdrm",
+                "version": "2.4.119",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "libarchive",
+                "version": "3.8.7",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "gtest",
+                "version": "1.18.0",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "glm",
+                "version": "1.0.3",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "fmt",
+                "version": "12.2.0",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "fmt",
+                "version": "12.1.0",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "ffmpeg",
+                "version": "9.0.2",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "fast_float",
+                "version": "8.2.10",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "fast_float",
+                "version": "8.1.0",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "expat",
+                "version": "2.8.3",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "elfutils",
+                "version": "0.190",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "draco",
+                "version": "1.5.7",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "dav1d",
+                "version": "1.5.4",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "cpython",
+                "version": "3.12.7",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "cloudini",
+                "version": "1.5.0",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "bzip2",
+                "version": "1.0.8",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "benchmark",
+                "version": "1.9.5",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "backward-cpp",
+                "version": "1.6",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "assimp",
+                "version": "6.0.5",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "xorg-macros",
+                "version": "1.19.3",
+                "isDev": true,
+                "isDirect": null
+            },
+            {
+                "name": "pkgconf",
+                "version": "2.5.1",
+                "isDev": true,
+                "isDirect": null
+            },
+            {
+                "name": "pkgconf",
+                "version": "2.1.0",
+                "isDev": true,
+                "isDirect": null
+            },
+            {
+                "name": "pkgconf",
+                "version": "2.0.3",
+                "isDev": true,
+                "isDirect": null
+            },
+            {
+                "name": "ninja",
+                "version": "1.13.2",
+                "isDev": true,
+                "isDirect": null
+            },
+            {
+                "name": "nasm",
+                "version": "3.01",
+                "isDev": true,
+                "isDirect": null
+            },
+            {
+                "name": "nasm",
+                "version": "2.16.01",
+                "isDev": true,
+                "isDirect": null
+            },
+            {
+                "name": "nasm",
+                "version": "2.15.05",
+                "isDev": true,
+                "isDirect": null
+            },
+            {
+                "name": "meson",
+                "version": "1.10.2",
+                "isDev": true,
+                "isDirect": null
+            },
+            {
+                "name": "m4",
+                "version": "1.4.19",
+                "isDev": true,
+                "isDirect": null
+            },
+            {
+                "name": "libtool",
+                "version": "2.4.7",
+                "isDev": true,
+                "isDirect": null
+            },
+            {
+                "name": "gnu-config",
+                "version": "cci.20210814",
+                "isDev": true,
+                "isDirect": null
+            },
+            {
+                "name": "gettext",
+                "version": "0.22.5",
+                "isDev": true,
+                "isDirect": null
+            },
+            {
+                "name": "flex",
+                "version": "2.6.4",
+                "isDev": true,
+                "isDirect": null
+            },
+            {
+                "name": "cmake",
+                "version": "4.4.2",
+                "isDev": true,
+                "isDirect": null
+            },
+            {
+                "name": "bison",
+                "version": "3.8.2",
+                "isDev": true,
+                "isDirect": null
+            },
+            {
+                "name": "automake",
+                "version": "1.16.5",
+                "isDev": true,
+                "isDirect": null
+            },
+            {
+                "name": "autoconf",
+                "version": "2.71",
+                "isDev": true,
+                "isDirect": null
+            }
+        ]
+    },
+    {
+        "name": "rippled conan.lock",
+        "file": "real/rippled/conan.lock",
+        "expected": [
+            {
+                "name": "zlib",
+                "version": "1.3.2",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "xxhash",
+                "version": "0.8.3",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "xrpl-rpc-spec",
+                "version": "0.1.29",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "sqlite3",
+                "version": "3.53.0",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "soci",
+                "version": "4.0.3",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "snappy",
+                "version": "1.1.10",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "secp256k1",
+                "version": "0.7.1",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "rocksdb",
+                "version": "10.5.1",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "re2",
+                "version": "20251105",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "protobuf",
+                "version": "6.33.5",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "openssl",
+                "version": "3.6.3",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "nudb",
+                "version": "2.0.9",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "mpt-crypto",
+                "version": "1.0.2",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "lz4",
+                "version": "1.10.0",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "libiconv",
+                "version": "1.17",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "libbacktrace",
+                "version": "cci.20210118",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "jemalloc",
+                "version": "5.3.1",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "gtest",
+                "version": "1.17.0",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "grpc",
+                "version": "1.81.1",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "fast_float",
+                "version": "8.2.10",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "ed25519",
+                "version": "2015.03",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "date",
+                "version": "3.0.4",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "corrosion",
+                "version": "0.6.1",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "c-ares",
+                "version": "1.34.6",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "bzip2",
+                "version": "1.0.8",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "boost",
+                "version": "1.91.0",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "benchmark",
+                "version": "1.9.5",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "abseil",
+                "version": "20250127.0",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "strawberryperl",
+                "version": "5.32.1.1",
+                "isDev": true,
+                "isDirect": null
+            },
+            {
+                "name": "nasm",
+                "version": "2.16.01",
+                "isDev": true,
+                "isDirect": null
+            },
+            {
+                "name": "msys2",
+                "version": "cci.latest",
+                "isDev": true,
+                "isDirect": null
+            },
+            {
+                "name": "m4",
+                "version": "1.4.19",
+                "isDev": true,
+                "isDirect": null
+            },
+            {
+                "name": "cmake",
+                "version": "4.3.3",
+                "isDev": true,
+                "isDirect": null
+            },
+            {
+                "name": "b2",
+                "version": "5.4.2",
+                "isDev": true,
+                "isDirect": null
+            },
+            {
+                "name": "automake",
+                "version": "1.16.5",
+                "isDev": true,
+                "isDirect": null
+            },
+            {
+                "name": "autoconf",
+                "version": "2.71",
+                "isDev": true,
+                "isDirect": null
+            }
+        ]
+    },
+    {
+        "name": "rippled conanfile.py",
+        "file": "real/rippled/conanfile.py",
+        "expected": [
+            {
+                "name": "corrosion",
+                "version": "0.6.1",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "ed25519",
+                "version": "2015.03",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "fast_float",
+                "version": "8.2.10",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "grpc",
+                "version": "1.81.1",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "nudb",
+                "version": "2.0.9",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "openssl",
+                "version": "3.6.3",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "soci",
+                "version": "4.0.3",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "xrpl-rpc-spec",
+                "version": "0.1.29",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "zlib",
+                "version": "1.3.2",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "gtest",
+                "version": "1.17.0",
+                "isDev": true,
+                "isDirect": true
+            },
+            {
+                "name": "benchmark",
+                "version": "1.9.5",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "boost",
+                "version": "1.91.0",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "date",
+                "version": "3.0.4",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "jemalloc",
+                "version": "5.3.1",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "lz4",
+                "version": "1.10.0",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "mpt-crypto",
+                "version": "1.0.2",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "protobuf",
+                "version": "6.33.5",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "rocksdb",
+                "version": "10.5.1",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "secp256k1",
+                "version": "0.7.1",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "sqlite3",
+                "version": "3.53.0",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "xxhash",
+                "version": "0.8.3",
+                "isDev": false,
+                "isDirect": true
+            }
+        ]
+    },
+    {
+        "name": "user-management conan.lock",
+        "file": "real/user-management/conan.lock",
+        "expected": [
+            {
+                "name": "restinio",
+                "version": "0.6.15",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "http_parser",
+                "version": "2.9.4",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "fmt",
+                "version": "8.1.1",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "expected-lite",
+                "version": "0.5.0",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "optional-lite",
+                "version": "3.5.0",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "string-view-lite",
+                "version": "1.6.0",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "variant-lite",
+                "version": "2.0.0",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "asio",
+                "version": "1.22.1",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "openssl",
+                "version": "1.1.1n",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "json-schema-validator",
+                "version": "2.1.0",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "nlohmann_json",
+                "version": "3.11.2",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "lyra",
+                "version": "1.6.0",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "spdlog",
+                "version": "1.10.0",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "catch2",
+                "version": "2.13.9",
+                "isDev": false,
+                "isDirect": null
+            }
+        ]
+    },
+    {
+        "name": "lock-malformed conan.lock",
+        "file": "edge/lock-malformed/conan.lock",
+        "expected": [
+            {
+                "name": "conan.lock",
+                "version": "",
+                "isDev": false,
+                "isDirect": null,
+                "uncheckedReason": "conan-malformed"
+            }
+        ]
+    },
+    {
+        "name": "lock-v1-build conan.lock",
+        "file": "edge/lock-v1-build/conan.lock",
+        "expected": [
+            {
+                "name": "zlib",
+                "version": "1.2.11",
+                "isDev": false,
+                "isDirect": null
+            },
+            {
+                "name": "cmake",
+                "version": "3.21.3",
+                "isDev": true,
+                "isDirect": null
+            }
+        ]
+    },
+    {
+        "name": "py conanfile.py",
+        "file": "edge/py/conanfile.py",
+        "expected": [
+            {
+                "name": "zlib",
+                "version": "1.3.1",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "openssl",
+                "version": "3.0.13",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "cmake",
+                "version": "3.27.7",
+                "isDev": true,
+                "isDirect": true
+            },
+            {
+                "name": "meson",
+                "version": "1.2.3",
+                "isDev": true,
+                "isDirect": true
+            },
+            {
+                "name": "libcurl",
+                "version": "8.3.0",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "sqlite3",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "uncheckedReason": "conan-dynamic"
+            },
+            {
+                "name": "self._boost",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "uncheckedReason": "conan-dynamic"
+            },
+            {
+                "name": "libpng",
+                "version": "[>=1.6 <2]",
+                "isDev": false,
+                "isDirect": true,
+                "uncheckedReason": "conan-range"
+            },
+            {
+                "name": "fmt",
+                "version": "10.2.1",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "wolfssl",
+                "version": "5.6.4",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "gtest",
+                "version": "1.14.0",
+                "isDev": true,
+                "isDirect": true
+            },
+            {
+                "name": "pkgconf",
+                "version": "",
+                "isDev": true,
+                "isDirect": true,
+                "uncheckedReason": "conan-dynamic"
+            }
+        ]
+    },
+    {
+        "name": "txt conanfile.txt",
+        "file": "edge/txt/conanfile.txt",
+        "expected": [
+            {
+                "name": "zlib",
+                "version": "1.2.11",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "openssl",
+                "version": "[>=1.1 <4]",
+                "isDev": false,
+                "isDirect": true,
+                "uncheckedReason": "conan-range"
+            },
+            {
+                "name": "poco",
+                "version": "1.12.4",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "fmt",
+                "version": "10.1.1",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "boost",
+                "version": "1.83.0",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "sdl2",
+                "version": "2.0.5",
+                "isDev": false,
+                "isDirect": true
+            },
+            {
+                "name": "not a reference",
+                "version": "",
+                "isDev": false,
+                "isDirect": true,
+                "uncheckedReason": "conan-malformed"
+            },
+            {
+                "name": "cmake",
+                "version": "3.27.7",
+                "isDev": true,
+                "isDirect": true
+            },
+            {
+                "name": "ninja",
+                "version": "1.11.1",
+                "isDev": true,
+                "isDirect": true
+            },
+            {
+                "name": "gtest",
+                "version": "1.14.0",
+                "isDev": true,
+                "isDirect": true
+            }
+        ]
+    }
+]

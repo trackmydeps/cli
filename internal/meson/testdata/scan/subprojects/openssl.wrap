@@ -1,0 +1,5 @@
+[wrap-git]
+directory = openssl
+url = https://github.com/openssl/openssl.git
+push-url = git@github.com:acme/openssl.git
+revision = openssl-3.0.5

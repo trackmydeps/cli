@@ -1,0 +1,14 @@
+* text=auto eol=lf
+# Parser fixtures are compared byte for byte (one has CRLF line endings on purpose).
+pkg/lockfile/testdata/** -text
+internal/ospkg/testdata/** -text
+# Git index files and .gitmodules cases, byte for byte.
+internal/submodule/testdata/** -text
+# Meson wraps, byte for byte with the web app's (a CRLF case on purpose).
+internal/meson/testdata/** -text
+# Prebuilt libraries sliced from real builds: binary.
+internal/binlib/testdata/real/** binary
+internal/binlib/testdata/synthetic/*.a binary
+internal/binlib/testdata/synthetic/*.lib binary
+internal/binlib/testdata/pe/*.dll binary
+internal/binlib/testdata/pe/*.exe binary

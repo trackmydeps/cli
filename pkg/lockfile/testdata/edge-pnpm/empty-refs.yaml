@@ -1,0 +1,25 @@
+---
+lockfileVersion: '9.0'
+importers:
+  .:
+    packageManagerDependencies:
+      pnpm: {specifier: '1', version: /}
+packages:
+  '(x)': {}
+  pnpm@1.0.0: {}
+snapshots:
+  '(x)': {}
+  pnpm@1.0.0:
+    dependencies: {a: '(x)'}
+---
+lockfileVersion: '9.0'
+importers:
+  .:
+    dependencies:
+      b: {specifier: '1', version: '(peer@1)'}
+packages:
+  b@1.0.0: {}
+snapshots:
+  b@1.0.0:
+    dependencies: {c: /}
+

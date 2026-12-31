@@ -1,0 +1,114 @@
+[
+    {
+        "ecosystem": "crates.io",
+        "name": "aho-corasick",
+        "version": "0.7.20",
+        "isDev": false,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "crates.io",
+        "name": "autocfg",
+        "version": "1.5.1",
+        "isDev": true,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "crates.io",
+        "name": "chrono",
+        "version": "0.4.19",
+        "isDev": true,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "crates.io",
+        "name": "libc",
+        "version": "0.2.190",
+        "isDev": false,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "crates.io",
+        "name": "memchr",
+        "version": "2.8.3",
+        "isDev": false,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "crates.io",
+        "name": "num-integer",
+        "version": "0.1.47",
+        "isDev": true,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "crates.io",
+        "name": "num-traits",
+        "version": "0.2.19",
+        "isDev": true,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "crates.io",
+        "name": "pest",
+        "version": "2.9.2",
+        "isDev": false,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "crates.io",
+        "name": "regex",
+        "version": "1.5.4",
+        "isDev": false,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "crates.io",
+        "name": "regex-syntax",
+        "version": "0.6.29",
+        "isDev": false,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "crates.io",
+        "name": "smallvec",
+        "version": "1.6.0",
+        "isDev": false,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "crates.io",
+        "name": "time",
+        "version": "0.1.43",
+        "isDev": false,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "crates.io",
+        "name": "ucd-trie",
+        "version": "0.1.7",
+        "isDev": false,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "crates.io",
+        "name": "winapi",
+        "version": "0.3.9",
+        "isDev": false,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "crates.io",
+        "name": "winapi-i686-pc-windows-gnu",
+        "version": "0.4.0",
+        "isDev": false,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "crates.io",
+        "name": "winapi-x86_64-pc-windows-gnu",
+        "version": "0.4.0",
+        "isDev": false,
+        "isDirect": false
+    }
+]

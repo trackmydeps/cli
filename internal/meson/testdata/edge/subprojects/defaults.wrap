@@ -1,0 +1,5 @@
+[DEFAULT]
+revision = v3.11.3
+
+[wrap-git]
+url = https://github.com/nlohmann/json.git

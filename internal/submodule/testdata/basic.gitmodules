@@ -1,0 +1,16 @@
+# Submodules of a C++ project
+[submodule "Extern/zlib"]
+	path = Extern/zlib
+	url = https://github.com/madler/zlib.git
+	branch = master
+[submodule "openssl"]
+	path = "Extern/openssl"
+	URL = git@github.com:openssl/openssl.git ; mirror below is unused
+[submodule "private"]
+	path = Extern/private
+	url = https://ci-token:glpat-secret@gitlab.example.com/team/private-lib.git
+[submodule "no-url"]
+	path = Extern/nothing
+[core]
+	path = not/a/submodule
+	url = https://example.com/not.git

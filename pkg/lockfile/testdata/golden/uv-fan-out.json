@@ -1,0 +1,16 @@
+[
+    {
+        "ecosystem": "PyPI",
+        "name": "a",
+        "version": "1.0.0",
+        "isDev": false,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "PyPI",
+        "name": "b",
+        "version": "1.0.0",
+        "isDev": null,
+        "isDirect": true
+    }
+]

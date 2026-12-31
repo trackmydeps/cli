@@ -1,0 +1,58 @@
+[
+    {
+        "ecosystem": "npm",
+        "name": "axios",
+        "version": "0.21.0",
+        "isDev": false,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "npm",
+        "name": "debug",
+        "version": "2.6.8",
+        "isDev": false,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "npm",
+        "name": "follow-redirects",
+        "version": "1.16.1",
+        "isDev": false,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "npm",
+        "name": "lodash",
+        "version": "4.17.15",
+        "isDev": false,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "npm",
+        "name": "lodash",
+        "version": "4.17.4",
+        "isDev": false,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "npm",
+        "name": "minimist",
+        "version": "0.0.8",
+        "isDev": true,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "npm",
+        "name": "mkdirp",
+        "version": "0.5.1",
+        "isDev": true,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "npm",
+        "name": "ms",
+        "version": "2.0.0",
+        "isDev": false,
+        "isDirect": false
+    }
+]

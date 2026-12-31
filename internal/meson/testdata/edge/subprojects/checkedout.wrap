@@ -1,0 +1,4 @@
+[wrap-git]
+directory = checkedout-1.0
+url = https://github.com/catchorg/Catch2.git
+revision = v3.5.2

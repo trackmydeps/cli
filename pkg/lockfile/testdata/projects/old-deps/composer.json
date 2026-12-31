@@ -1,0 +1,14 @@
+{
+    "name": "fixture/app",
+    "require": {
+        "guzzlehttp/guzzle": "6.3.0",
+        "twig/twig": "v2.4.4"
+    },
+    "require-dev": {
+        "symfony/var-dumper": "v4.4.0"
+    },
+    "config": {"platform": {"php": "7.4.0"},
+        "audit": {
+            "block-insecure": false
+        }}
+}

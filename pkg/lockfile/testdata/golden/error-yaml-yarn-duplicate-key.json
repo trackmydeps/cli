@@ -1,0 +1,3 @@
+{
+    "error": "yarn.lock is not valid YAML: Duplicate key \"a@npm:^1.0.0\" detected at line 10."
+}

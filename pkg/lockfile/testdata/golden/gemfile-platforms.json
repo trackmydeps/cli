@@ -1,0 +1,16 @@
+[
+    {
+        "ecosystem": "RubyGems",
+        "name": "nokogiri",
+        "version": "1.16.0",
+        "isDev": null,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "RubyGems",
+        "name": "racc",
+        "version": "1.7.3",
+        "isDev": null,
+        "isDirect": false
+    }
+]

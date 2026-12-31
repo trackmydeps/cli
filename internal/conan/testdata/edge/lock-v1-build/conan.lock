@@ -1,0 +1,23 @@
+{
+ "graph_lock": {
+  "nodes": {
+   "0": {
+    "path": "conanfile.txt",
+    "requires": ["1"],
+    "build_requires": ["2"],
+    "context": "host"
+   },
+   "1": {
+    "ref": "zlib/1.2.11#b1fa1e2d2a5dc7e9b1d3b4f1a8b0b9a1",
+    "context": "host"
+   },
+   "2": {
+    "ref": "cmake/3.21.3",
+    "context": "build"
+   }
+  },
+  "revisions_enabled": true
+ },
+ "version": "0.4",
+ "profile_host": "[settings]\nos=Linux\n"
+}

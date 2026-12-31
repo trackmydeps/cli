@@ -1,0 +1,471 @@
+{
+  "ecosystem": "Debian:12",
+  "packages": [
+    {
+      "name": "adduser",
+      "version": "3.134",
+      "binaries": [
+        "adduser"
+      ]
+    },
+    {
+      "name": "apt",
+      "version": "2.6.2",
+      "binaries": [
+        "apt",
+        "libapt-pkg6.0"
+      ]
+    },
+    {
+      "name": "base-files",
+      "version": "12.4+deb12u15",
+      "binaries": [
+        "base-files"
+      ]
+    },
+    {
+      "name": "base-passwd",
+      "version": "3.6.1",
+      "binaries": [
+        "base-passwd"
+      ]
+    },
+    {
+      "name": "bash",
+      "version": "5.2.15-2",
+      "binaries": [
+        "bash"
+      ]
+    },
+    {
+      "name": "util-linux",
+      "version": "2.38.1-5+deb12u3",
+      "binaries": [
+        "bsdutils",
+        "libblkid1",
+        "libmount1",
+        "libsmartcols1",
+        "libuuid1",
+        "mount",
+        "util-linux",
+        "util-linux-extra"
+      ]
+    },
+    {
+      "name": "coreutils",
+      "version": "9.1-1",
+      "binaries": [
+        "coreutils"
+      ]
+    },
+    {
+      "name": "dash",
+      "version": "0.5.12-2",
+      "binaries": [
+        "dash"
+      ]
+    },
+    {
+      "name": "debconf",
+      "version": "1.5.82",
+      "binaries": [
+        "debconf"
+      ]
+    },
+    {
+      "name": "debian-archive-keyring",
+      "version": "2023.3+deb12u2",
+      "binaries": [
+        "debian-archive-keyring"
+      ]
+    },
+    {
+      "name": "debianutils",
+      "version": "5.7-0.5~deb12u1",
+      "binaries": [
+        "debianutils"
+      ]
+    },
+    {
+      "name": "diffutils",
+      "version": "1:3.8-4",
+      "binaries": [
+        "diffutils"
+      ]
+    },
+    {
+      "name": "dpkg",
+      "version": "1.21.23",
+      "binaries": [
+        "dpkg"
+      ]
+    },
+    {
+      "name": "e2fsprogs",
+      "version": "1.47.0-2",
+      "binaries": [
+        "e2fsprogs",
+        "libcom-err2",
+        "libext2fs2",
+        "libss2",
+        "logsave"
+      ]
+    },
+    {
+      "name": "findutils",
+      "version": "4.9.0-4",
+      "binaries": [
+        "findutils"
+      ]
+    },
+    {
+      "name": "gcc-12",
+      "version": "12.2.0-14+deb12u1",
+      "binaries": [
+        "gcc-12-base",
+        "libgcc-s1",
+        "libstdc++6"
+      ]
+    },
+    {
+      "name": "gnupg2",
+      "version": "2.2.40-1.1+deb12u2",
+      "binaries": [
+        "gpgv"
+      ]
+    },
+    {
+      "name": "grep",
+      "version": "3.8-5",
+      "binaries": [
+        "grep"
+      ]
+    },
+    {
+      "name": "gzip",
+      "version": "1.12-1",
+      "binaries": [
+        "gzip"
+      ]
+    },
+    {
+      "name": "hostname",
+      "version": "3.23+nmu1",
+      "binaries": [
+        "hostname"
+      ]
+    },
+    {
+      "name": "init-system-helpers",
+      "version": "1.65.2+deb12u1",
+      "binaries": [
+        "init-system-helpers"
+      ]
+    },
+    {
+      "name": "acl",
+      "version": "2.3.1-3",
+      "binaries": [
+        "libacl1"
+      ]
+    },
+    {
+      "name": "attr",
+      "version": "1:2.5.1-4",
+      "binaries": [
+        "libattr1"
+      ]
+    },
+    {
+      "name": "audit",
+      "version": "1:3.0.9-1",
+      "binaries": [
+        "libaudit-common",
+        "libaudit1"
+      ]
+    },
+    {
+      "name": "bzip2",
+      "version": "1.0.8-5",
+      "binaries": [
+        "libbz2-1.0"
+      ]
+    },
+    {
+      "name": "glibc",
+      "version": "2.36-9+deb12u14",
+      "binaries": [
+        "libc-bin",
+        "libc6"
+      ]
+    },
+    {
+      "name": "libcap-ng",
+      "version": "0.8.3-1",
+      "binaries": [
+        "libcap-ng0"
+      ]
+    },
+    {
+      "name": "libcap2",
+      "version": "1:2.66-4+deb12u3",
+      "binaries": [
+        "libcap2"
+      ]
+    },
+    {
+      "name": "libxcrypt",
+      "version": "1:4.4.33-2",
+      "binaries": [
+        "libcrypt1"
+      ]
+    },
+    {
+      "name": "db5.3",
+      "version": "5.3.28+dfsg2-1",
+      "binaries": [
+        "libdb5.3"
+      ]
+    },
+    {
+      "name": "cdebconf",
+      "version": "0.270",
+      "binaries": [
+        "libdebconfclient0"
+      ]
+    },
+    {
+      "name": "libffi",
+      "version": "3.4.4-1",
+      "binaries": [
+        "libffi8"
+      ]
+    },
+    {
+      "name": "libgcrypt20",
+      "version": "1.10.1-3+deb12u1",
+      "binaries": [
+        "libgcrypt20"
+      ]
+    },
+    {
+      "name": "gmp",
+      "version": "2:6.2.1+dfsg1-1.1",
+      "binaries": [
+        "libgmp10"
+      ]
+    },
+    {
+      "name": "gnutls28",
+      "version": "3.7.9-2+deb12u7",
+      "binaries": [
+        "libgnutls30"
+      ]
+    },
+    {
+      "name": "libgpg-error",
+      "version": "1.46-1",
+      "binaries": [
+        "libgpg-error0"
+      ]
+    },
+    {
+      "name": "nettle",
+      "version": "3.8.1-2",
+      "binaries": [
+        "libhogweed6",
+        "libnettle8"
+      ]
+    },
+    {
+      "name": "libidn2",
+      "version": "2.3.3-1",
+      "binaries": [
+        "libidn2-0"
+      ]
+    },
+    {
+      "name": "lz4",
+      "version": "1.9.4-1",
+      "binaries": [
+        "liblz4-1"
+      ]
+    },
+    {
+      "name": "xz-utils",
+      "version": "5.4.1-1+deb12u2",
+      "binaries": [
+        "liblzma5"
+      ]
+    },
+    {
+      "name": "libmd",
+      "version": "1.0.4-2",
+      "binaries": [
+        "libmd0"
+      ]
+    },
+    {
+      "name": "p11-kit",
+      "version": "0.24.1-2",
+      "binaries": [
+        "libp11-kit0"
+      ]
+    },
+    {
+      "name": "pam",
+      "version": "1.5.2-6+deb12u2",
+      "binaries": [
+        "libpam-modules",
+        "libpam-modules-bin",
+        "libpam-runtime",
+        "libpam0g"
+      ]
+    },
+    {
+      "name": "pcre2",
+      "version": "10.42-1+deb12u2",
+      "binaries": [
+        "libpcre2-8-0"
+      ]
+    },
+    {
+      "name": "libseccomp",
+      "version": "2.5.4-1+deb12u1",
+      "binaries": [
+        "libseccomp2"
+      ]
+    },
+    {
+      "name": "libselinux",
+      "version": "3.4-1",
+      "binaries": [
+        "libselinux1"
+      ]
+    },
+    {
+      "name": "libsemanage",
+      "version": "3.4-1",
+      "binaries": [
+        "libsemanage-common",
+        "libsemanage2"
+      ]
+    },
+    {
+      "name": "libsepol",
+      "version": "3.4-2.1",
+      "binaries": [
+        "libsepol2"
+      ]
+    },
+    {
+      "name": "systemd",
+      "version": "252.39-1~deb12u2",
+      "binaries": [
+        "libsystemd0",
+        "libudev1"
+      ]
+    },
+    {
+      "name": "libtasn1-6",
+      "version": "4.19.0-2+deb12u1",
+      "binaries": [
+        "libtasn1-6"
+      ]
+    },
+    {
+      "name": "ncurses",
+      "version": "6.4-4",
+      "binaries": [
+        "libtinfo6",
+        "ncurses-base",
+        "ncurses-bin"
+      ]
+    },
+    {
+      "name": "libunistring",
+      "version": "1.0-2",
+      "binaries": [
+        "libunistring2"
+      ]
+    },
+    {
+      "name": "xxhash",
+      "version": "0.8.1-1",
+      "binaries": [
+        "libxxhash0"
+      ]
+    },
+    {
+      "name": "libzstd",
+      "version": "1.5.4+dfsg2-5",
+      "binaries": [
+        "libzstd1"
+      ]
+    },
+    {
+      "name": "shadow",
+      "version": "1:4.13+dfsg1-1+deb12u2",
+      "binaries": [
+        "login",
+        "passwd"
+      ]
+    },
+    {
+      "name": "mawk",
+      "version": "1.3.4.20200120-3.1",
+      "binaries": [
+        "mawk"
+      ]
+    },
+    {
+      "name": "perl",
+      "version": "5.36.0-7+deb12u4",
+      "binaries": [
+        "perl-base"
+      ]
+    },
+    {
+      "name": "sed",
+      "version": "4.9-1+deb12u1",
+      "binaries": [
+        "sed"
+      ]
+    },
+    {
+      "name": "sysvinit",
+      "version": "3.06-4",
+      "binaries": [
+        "sysvinit-utils"
+      ]
+    },
+    {
+      "name": "tar",
+      "version": "1.34+dfsg-1.2+deb12u1",
+      "binaries": [
+        "tar"
+      ]
+    },
+    {
+      "name": "tzdata",
+      "version": "2026f-0+deb12u1",
+      "binaries": [
+        "tzdata"
+      ]
+    },
+    {
+      "name": "usrmerge",
+      "version": "37~deb12u1",
+      "binaries": [
+        "usr-is-merged"
+      ]
+    },
+    {
+      "name": "zlib",
+      "version": "1:1.2.13.dfsg-1",
+      "binaries": [
+        "zlib1g"
+      ]
+    }
+  ]
+}

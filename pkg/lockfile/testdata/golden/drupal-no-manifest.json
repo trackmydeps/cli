@@ -1,0 +1,9 @@
+[
+    {
+        "ecosystem": "Packagist",
+        "name": "drupal/access_code",
+        "version": "2.0.3",
+        "isDev": false,
+        "isDirect": null
+    }
+]

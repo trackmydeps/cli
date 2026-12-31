@@ -1,0 +1,8 @@
+[wrap-git]
+directory = klib
+url = https://github.com/attractivechaos/klib.git
+revision = 97a0fcb790b43b9e5da8994f4671021fec036f19
+patch_directory = klib
+
+[provide]
+klib = klib_dep

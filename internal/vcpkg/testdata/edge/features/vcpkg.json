@@ -1,0 +1,31 @@
+{
+  "$comment": "the project's own features: default (tls) and optional (db, tools), a feature turning on another one, a dependency also listed at the top",
+  "name": "app",
+  "version": "1.0.0",
+  "builtin-baseline": "3426db05b996481ca31e95fff3734cf23e0f51bc",
+  "dependencies": ["fmt"],
+  "default-features": ["tls", { "name": "db", "platform": "windows" }],
+  "features": {
+    "tls": {
+      "description": "TLS support",
+      "dependencies": [
+        "openssl",
+        { "name": "curl", "default-features": false, "features": ["ssl"] }
+      ]
+    },
+    "db": {
+      "description": "SQLite storage, with TLS",
+      "dependencies": [
+        { "name": "sqlite3", "platform": "!uwp" },
+        { "name": "app", "default-features": false, "features": ["tls"] },
+        "fmt"
+      ]
+    },
+    "tools": {
+      "description": "Build tools",
+      "dependencies": [{ "name": "pkgconf", "host": true }]
+    },
+    "docs": { "description": "No dependencies" }
+  },
+  "overrides": [{ "name": "curl", "version": "8.3.0" }]
+}

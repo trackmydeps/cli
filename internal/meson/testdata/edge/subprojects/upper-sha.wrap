@@ -1,0 +1,4 @@
+[wrap-git]
+url = https://github.com/madler/zlib.git
+revision = 51B7F2ABDADE71CD9BB0E7A373EF2610EC6F9DAF
+depth = 1

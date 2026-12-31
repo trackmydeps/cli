@@ -1,0 +1,38 @@
+version: 2
+project_name: cve-monitor
+
+builds:
+  - main: ./cmd/cve-monitor
+    binary: cve-monitor
+    env: [CGO_ENABLED=0]
+    goos: [linux, darwin, windows]
+    goarch: [amd64, arm64]
+    flags: [-trimpath]
+    mod_timestamp: "{{ .CommitTimestamp }}"
+    ldflags:
+      - -s -w -X main.version={{ .Version }} -X main.commit={{ .ShortCommit }} -X main.date={{ .CommitDate }}
+
+archives:
+  - formats: [tar.gz]
+    format_overrides:
+      - goos: windows
+        formats: [zip]
+    files: [README.md, CHANGELOG.md, LICENSE, NOTICE, THIRD_PARTY_LICENSES]
+
+checksum:
+  name_template: checksums.txt
+
+# Keyless: the certificate names the release workflow and the tag.
+signs:
+  - cmd: cosign
+    artifacts: checksum
+    signature: "${artifact}.sigstore.json"
+    args: [sign-blob, "--bundle=${signature}", "${artifact}", --yes]
+
+changelog:
+  disable: true
+
+# A draft until everything is uploaded: the release workflow publishes it, after which it can't be changed.
+release:
+  draft: true
+  replace_existing_draft: true

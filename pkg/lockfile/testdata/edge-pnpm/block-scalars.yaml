@@ -1,0 +1,38 @@
+lockfileVersion: '9.0'
+
+importers:
+
+  .:
+    dependencies:
+      a:
+        specifier: 1.0.0
+        version: 1.0.0
+      b:
+        specifier: 1.0.0
+        version: 1.0.0
+
+packages:
+
+  a@1.0.0:
+    resolution: {integrity: sha512-AAAA}
+    deprecated: |2-
+
+
+        newlines then spaces
+                              deeper than 16 columns
+
+  b@1.0.0:
+    resolution: {integrity: sha512-AAAA}
+    deprecated: |-
+      first line
+                 eleven spaces deeper
+
+snapshots:
+
+  a@1.0.0: {}
+
+  b@1.0.0:
+    dependencies:
+      c: 1.0.0
+
+  c@1.0.0: {}

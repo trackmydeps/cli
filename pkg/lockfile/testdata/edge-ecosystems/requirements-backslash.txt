@@ -1,0 +1,4 @@
+# cache in C:\pip\
+requests==2.0
+flask==1.0 \
+    --hash=sha256:abc

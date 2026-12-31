@@ -1,0 +1,23 @@
+[
+    {
+        "ecosystem": "npm",
+        "name": "@pnpm/exe.darwin-arm64",
+        "version": "12.4.2",
+        "isDev": false,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "npm",
+        "name": "@pnpm/exe.linux-x64",
+        "version": "12.4.2",
+        "isDev": false,
+        "isDirect": false
+    },
+    {
+        "ecosystem": "npm",
+        "name": "pnpm",
+        "version": "12.4.2",
+        "isDev": false,
+        "isDirect": true
+    }
+]

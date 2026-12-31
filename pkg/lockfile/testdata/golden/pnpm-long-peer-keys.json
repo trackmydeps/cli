@@ -1,0 +1,16 @@
+[
+    {
+        "ecosystem": "npm",
+        "name": "@acme/widget",
+        "version": "1.0.0",
+        "isDev": false,
+        "isDirect": true
+    },
+    {
+        "ecosystem": "npm",
+        "name": "plugin",
+        "version": "2.0.0",
+        "isDev": false,
+        "isDirect": true
+    }
+]

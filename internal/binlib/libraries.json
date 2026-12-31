@@ -1,0 +1,310 @@
+[
+  {
+    "name": "lzo",
+    "cpes": ["oberhumer:lzo2", "oberhumer:liblzo2"],
+    "symbols": ["lzo1x_1_compress", "lzo1x_decompress", "lzo_version"],
+    "sources": [
+      {"kind": "bare", "symbol": "lzo_version_string", "regex": "^(\\d+\\.\\d+)$"},
+      {"kind": "function", "symbol": "lzo_version", "parts": [[4096, 16], [16, 256]], "format": "%d.%02d"}
+    ],
+    "header": {"file": "lzo/lzoconf.h", "macros": ["LZO_VERSION_STRING"]},
+    "note": "The file name says nothing: liblzo2.a can hold LZO 1.08. LZO_VERSION 0x1080 is 1.08, 0x20a0 is 2.10."
+  },
+  {
+    "name": "openssl",
+    "cpes": ["openssl:openssl"],
+    "symbols": ["OpenSSL_version", "OpenSSL_version_num", "SSLeay", "SSL_CTX_new", "OPENSSL_init_ssl"],
+    "sources": [
+      {"kind": "string", "regex": "^OpenSSL (\\d+\\.\\d+\\.\\d+[a-z]{0,2}) +\\d{1,2} [A-Z][a-z]{2} \\d{4}"},
+      {"kind": "function", "symbol": "OpenSSL_version_num", "min": 805306368, "parts": [[268435456, 16], [1048576, 256], [16, 256]], "format": "%d.%d.%d"},
+      {"kind": "versioninfo", "regex": "^The OpenSSL Toolkit$", "fixed": true}
+    ],
+    "header": {"file": "openssl/opensslv.h", "macros": ["OPENSSL_VERSION_STR"]},
+    "note": "libssl.a has no version of its own: it takes libcrypto.a's from the same folder and build. OpenSSL_version_num is read from 3.0 on (0xMNN00PP0); 1.x packs a patch letter. libcrypto-3.dll and libssl-3.dll (Python 3.13's): ProductName \"The OpenSSL Toolkit\", ProductVersion \"3.0.15\"."
+  },
+  {
+    "name": "zlib",
+    "cpes": ["zlib:zlib"],
+    "symbols": ["zlibVersion", "deflateInit_", "inflateInit_"],
+    "unless": ["zlib-ng"],
+    "sources": [
+      {"kind": "string", "regex": "^ ?(?:deflate|inflate) (\\d+\\.\\d+(?:\\.\\d+)*) Copyright"},
+      {"kind": "bare", "symbol": "zlibVersion", "regex": "^(\\d+\\.\\d+(?:\\.\\d+)*)$"},
+      {"kind": "versioninfo", "regex": "^zlib$"}
+    ],
+    "header": {"file": "zlib.h", "macros": ["ZLIB_VERSION"]},
+    "note": "zlib1.dll built with win32/zlib1.rc: ProductName \"zlib\", FileVersion ZLIB_VERSION."
+  },
+  {
+    "name": "zlib-ng",
+    "cpes": ["zlib-ng:zlib-ng"],
+    "symbols": ["zlibng_version", "zng_deflate", "zng_inflate"],
+    "sources": [
+      {"kind": "string", "regex": "^ ?zlib-ng (\\d+\\.\\d+\\.\\d+)"},
+      {"kind": "bare", "symbol": "zlibng_version", "regex": "^(\\d+\\.\\d+\\.\\d+)$"}
+    ],
+    "note": "Built zlib-compatible it carries zlib's names and copyright strings with zlib's version (1.3.1.zlib-ng): zlib is not reported from such a file."
+  },
+  {
+    "name": "zstd",
+    "cpes": ["facebook:zstandard"],
+    "symbols": ["ZSTD_versionNumber", "ZSTD_compress", "ZSTD_decompress"],
+    "sources": [
+      {"kind": "bare", "symbol": "ZSTD_versionString", "regex": "^(\\d+\\.\\d+\\.\\d+)$"},
+      {"kind": "function", "symbol": "ZSTD_versionNumber", "parts": [[10000, 100], [100, 100], [1, 100]], "format": "%d.%d.%d"}
+    ],
+    "header": {"file": "zstd.h", "macros": ["ZSTD_VERSION_MAJOR", "ZSTD_VERSION_MINOR", "ZSTD_VERSION_RELEASE"]}
+  },
+  {
+    "name": "mariadb-connector-c",
+    "cpes": ["mariadb:connector\\/c"],
+    "aliases": ["libmariadb"],
+    "symbols": ["mariadb_get_infov", "mariadb_connection"],
+    "sources": [
+      {"kind": "bare", "symbol": "mariadb_get_infov", "regex": "^(\\d+\\.\\d+\\.\\d+)$"},
+      {"kind": "function", "symbol": "mysql_get_client_version", "parts": [[10000, 100], [100, 100], [1, 100]], "format": "%d.%d.%d"}
+    ],
+    "note": "Holds two versions: Connector/C's own (3.4.11) and the server version it reports for compatibility (10.8.8). The package version is the one mysql_get_client_version() returns; without it the two bare numbers are a conflict."
+  },
+  {
+    "name": "lua",
+    "cpes": ["lua:lua"],
+    "symbols": ["lua_newstate", "lua_open", "luaL_newstate", "luaopen_base", "luaL_openlib"],
+    "unless": ["luajit"],
+    "sources": [
+      {"kind": "string", "regex": "^(?:\\$Lua(?:Version)?: )?Lua (\\d+\\.\\d+\\.\\d+)(?:$| +Copyright)"}
+    ],
+    "note": "liblualib.a (Lua 5.0's auxiliary library) is the same package."
+  },
+  {
+    "name": "luajit",
+    "cpes": ["luajit:luajit"],
+    "symbols": ["luaJIT_setmode"],
+    "sources": [
+      {"kind": "string", "regex": "^LuaJIT (\\d+\\.\\d+\\.\\d+)"}
+    ]
+  },
+  {
+    "name": "freetype",
+    "cpes": ["freetype:freetype"],
+    "symbols": ["FT_Init_FreeType"],
+    "sources": [
+      {"kind": "versioninfo", "regex": "^FreeType$", "fixed": true}
+    ],
+    "header": {"file": "freetype/freetype.h", "macros": ["FREETYPE_MAJOR", "FREETYPE_MINOR", "FREETYPE_PATCH"]},
+    "note": "The binary names no version: only a single freetype.h in the tree gives it, or freetype.dll's version resource (ProductName \"FreeType\", ProductVersion \"2.13.3\")."
+  },
+  {
+    "name": "sdl",
+    "cpes": ["libsdl:simple_directmedia_layer"],
+    "aliases": ["sdl2", "sdl3"],
+    "symbols": ["SDL_Init", "SDL_CreateWindow"],
+    "sources": [
+      {"kind": "buildinfo", "regex": "^SDL-(?:release-)?(\\d+\\.\\d+\\.\\d+)(?:-|$)"},
+      {"kind": "function", "symbol": "SDL_GetVersion_REAL", "min": 3000000, "parts": [[1000000, 1000], [1000, 1000], [1, 1000]], "format": "%d.%d.%d"},
+      {"kind": "versioninfo", "regex": "(?i)^SDL[23]?\\.dll$", "fixed": true}
+    ],
+    "header": {"file": "SDL3/SDL_version.h", "macros": ["SDL_MAJOR_VERSION", "SDL_MINOR_VERSION", "SDL_MICRO_VERSION"]},
+    "note": "SDL2.dll and SDL3.dll: OriginalFilename \"SDL3.dll\", ProductVersion \"3, 2, 0, 0\". Not by ProductName: SDL_image, SDL_mixer and SDL_ttf carry the same \"Simple DirectMedia Layer\" with their own versions (SDL2_image.dll 2.8.4, OriginalFilename \"SDL_image.dll\")."
+  },
+  {
+    "name": "python",
+    "cpes": ["python:python"],
+    "aliases": ["cpython"],
+    "symbols": ["Py_Initialize", "Py_GetVersion"],
+    "sources": [
+      {"kind": "bare", "symbol": "Py_GetVersion", "regex": "^(\\d+\\.\\d+\\.\\d+(?:(?:a|b|rc)\\d+)?)\\+?$"},
+      {"kind": "buildinfo", "regex": "^tags/v(\\d+\\.\\d+\\.\\d+(?:(?:a|b|rc)\\d+)?)$"},
+      {"kind": "data", "symbol": "Py_Version", "parts": [[16777216, 256], [65536, 256], [256, 256]], "format": "%d.%d.%d"},
+      {"kind": "versioninfo", "regex": "^Python$"}
+    ],
+    "note": "Deprecation messages name other versions (Python 3.6, 3.17): only getversion's string, the build's git tag and Py_Version count. python3xx.dll and python.exe: ProductName \"Python\", ProductVersion \"3.13.1\"; the fixed part holds a build number (3.13.1150.1013), never read."
+  },
+  {
+    "name": "argon2",
+    "cpes": [],
+    "symbols": ["argon2_hash", "argon2id_hash_raw"],
+    "sources": [],
+    "note": "ARGON2_VERSION_NUMBER (0x13) is the algorithm's version, not the release (releases are dates): never read."
+  },
+  {
+    "name": "libmd",
+    "cpes": [],
+    "symbols": ["MD2Init", "RMD160Init"],
+    "sources": []
+  },
+  {
+    "name": "gcc",
+    "cpes": ["gnu:gcc"],
+    "symbols": ["__gxx_personality_v0", "__udivti3"],
+    "sources": [
+      {"kind": "comment", "symbol": "__gxx_personality_v0", "regex": "^GCC: \\(.*\\) (\\d+\\.\\d+\\.\\d+)"},
+      {"kind": "comment", "symbol": "__udivti3", "regex": "^GCC: \\(.*\\) (\\d+\\.\\d+\\.\\d+)"}
+    ],
+    "note": "Only a vendored libstdc++.a or libgcc.a: the compiler that built other libraries is folder metadata (toolchains)."
+  },
+  {
+    "name": "curl",
+    "cpes": ["haxx:curl", "haxx:libcurl"],
+    "aliases": ["libcurl"]
+  },
+  {
+    "name": "boost",
+    "cpes": ["boost:boost"]
+  },
+  {
+    "name": "sqlite",
+    "cpes": ["sqlite:sqlite"],
+    "aliases": ["sqlite3"]
+  },
+  {
+    "name": "libpng",
+    "cpes": ["libpng:libpng"]
+  },
+  {
+    "name": "libjpeg-turbo",
+    "cpes": ["libjpeg-turbo:libjpeg-turbo"]
+  },
+  {
+    "name": "expat",
+    "cpes": ["libexpat_project:libexpat"],
+    "aliases": ["libexpat"]
+  },
+  {
+    "name": "libxml2",
+    "cpes": ["xmlsoft:libxml2"]
+  },
+  {
+    "name": "protobuf",
+    "cpes": ["google:protobuf"]
+  },
+  {
+    "name": "grpc",
+    "cpes": ["grpc:grpc"]
+  },
+  {
+    "name": "fmt",
+    "cpes": ["fmt:fmt"]
+  },
+  {
+    "name": "spdlog",
+    "cpes": ["gabime:spdlog"]
+  },
+  {
+    "name": "nlohmann_json",
+    "cpes": ["nlohmann:json"],
+    "aliases": ["nlohmann-json"]
+  },
+  {
+    "name": "libtiff",
+    "cpes": ["libtiff:libtiff"],
+    "aliases": ["tiff"]
+  },
+  {
+    "name": "libwebp",
+    "cpes": ["webmproject:libwebp"]
+  },
+  {
+    "name": "pcre",
+    "cpes": ["pcre:pcre"]
+  },
+  {
+    "name": "pcre2",
+    "cpes": ["pcre:pcre2"]
+  },
+  {
+    "name": "libssh",
+    "cpes": ["libssh:libssh"]
+  },
+  {
+    "name": "libssh2",
+    "cpes": ["libssh2:libssh2"]
+  },
+  {
+    "name": "nghttp2",
+    "cpes": ["nghttp2:nghttp2"],
+    "aliases": ["libnghttp2"]
+  },
+  {
+    "name": "c-ares",
+    "cpes": ["c-ares:c-ares", "c-ares_project:c-ares"]
+  },
+  {
+    "name": "libuv",
+    "cpes": ["libuv:libuv", "libuv_project:libuv"]
+  },
+  {
+    "name": "libevent",
+    "cpes": ["libevent_project:libevent"]
+  },
+  {
+    "name": "libarchive",
+    "cpes": ["libarchive:libarchive"]
+  },
+  {
+    "name": "xz",
+    "cpes": ["tukaani:xz"],
+    "aliases": ["xz_utils", "liblzma"]
+  },
+  {
+    "name": "bzip2",
+    "cpes": ["bzip:bzip2", "bzip2_project:bzip2"]
+  },
+  {
+    "name": "lz4",
+    "cpes": ["lz4_project:lz4", "yann_collet:lz4"]
+  },
+  {
+    "name": "libzip",
+    "cpes": ["nih:libzip", "libzip:libzip"]
+  },
+  {
+    "name": "giflib",
+    "cpes": ["giflib_project:giflib"]
+  },
+  {
+    "name": "openjpeg",
+    "cpes": ["uclouvain:openjpeg"]
+  },
+  {
+    "name": "harfbuzz",
+    "cpes": ["harfbuzz_project:harfbuzz"]
+  },
+  {
+    "name": "icu",
+    "cpes": ["icu-project:international_components_for_unicode"]
+  },
+  {
+    "name": "yaml-cpp",
+    "cpes": ["yaml-cpp_project:yaml-cpp"]
+  },
+  {
+    "name": "jsoncpp",
+    "cpes": ["jsoncpp_project:jsoncpp"]
+  },
+  {
+    "name": "tinyxml2",
+    "cpes": ["tinyxml2_project:tinyxml2"]
+  },
+  {
+    "name": "cjson",
+    "cpes": ["cjson_project:cjson", "davegamble:cjson"]
+  },
+  {
+    "name": "mbedtls",
+    "cpes": ["arm:mbed_tls"]
+  },
+  {
+    "name": "wolfssl",
+    "cpes": ["wolfssl:wolfssl"]
+  },
+  {
+    "name": "opencv",
+    "cpes": ["opencv:opencv"],
+    "aliases": ["opencv4", "opencv3"]
+  },
+  {
+    "name": "ffmpeg",
+    "cpes": ["ffmpeg:ffmpeg"]
+  }
+]

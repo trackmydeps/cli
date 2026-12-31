@@ -1,0 +1,567 @@
+[
+  {
+    "name": "modern-cpp-starter",
+    "dir": "real/modern-cpp-starter",
+    "base": "https://github.com/TheLartians/ModernCppStarter",
+    "expected": [
+      {
+        "name": "https://github.com/thelartians/packageproject.cmake",
+        "version": "v1.13.0",
+        "path": "CMakeLists.txt",
+        "declaration": "CPM"
+      },
+      {
+        "name": "https://github.com/fmtlib/fmt",
+        "version": "12.1.0",
+        "path": "CMakeLists.txt",
+        "declaration": "CPM"
+      },
+      {
+        "name": "https://github.com/jarro2783/cxxopts",
+        "version": "v3.3.1",
+        "path": "standalone/CMakeLists.txt",
+        "declaration": "CPM"
+      },
+      {
+        "name": "https://github.com/doctest/doctest",
+        "version": "v2.5.2",
+        "path": "test/CMakeLists.txt",
+        "declaration": "CPM"
+      },
+      {
+        "name": "https://github.com/thelartians/format.cmake",
+        "version": "v1.8.3",
+        "path": "test/CMakeLists.txt",
+        "declaration": "CPM"
+      }
+    ]
+  },
+  {
+    "name": "cpm-examples",
+    "dir": "real/cpm-examples",
+    "base": "https://github.com/cpm-cmake/CPM.cmake",
+    "expected": [
+      {
+        "name": "https://github.com/boostorg/boost",
+        "version": "boost-1.86.0",
+        "path": "boost/CMakeLists.txt",
+        "declaration": "URL"
+      },
+      {
+        "name": "https://github.com/fmtlib/fmt",
+        "version": "7.1.3",
+        "path": "fmt/CMakeLists.txt",
+        "declaration": "CPM"
+      },
+      {
+        "name": "https://github.com/cpm-cmake/testpack-fibonacci",
+        "version": "v2.0",
+        "path": "gtest/CMakeLists.txt",
+        "declaration": "CPM"
+      },
+      {
+        "name": "https://github.com/google/googletest",
+        "version": "release-1.12.1",
+        "path": "gtest/CMakeLists.txt",
+        "declaration": "CPM"
+      },
+      {
+        "name": "https://github.com/nlohmann/json",
+        "version": "v3.10.5",
+        "path": "json/CMakeLists.txt",
+        "declaration": "CPM"
+      },
+      {
+        "name": "https://github.com/jbeder/yaml-cpp",
+        "version": "yaml-cpp-0.6.3",
+        "path": "yaml/CMakeLists.txt",
+        "declaration": "CPM"
+      }
+    ]
+  },
+  {
+    "name": "libigl",
+    "dir": "real/libigl",
+    "base": "https://github.com/libigl/libigl",
+    "expected": [
+      {
+        "name": "https://github.com/catchorg/catch2",
+        "version": "v2.13.8",
+        "path": "cmake/recipes/external/catch2.cmake",
+        "declaration": "GIT_TAG"
+      },
+      {
+        "name": "https://gitlab.com/libeigen/eigen",
+        "version": "tags/5.0.1",
+        "path": "cmake/recipes/external/eigen.cmake",
+        "declaration": "GIT_TAG"
+      },
+      {
+        "name": "https://github.com/glfw/glfw",
+        "version": "3327050ca66ad34426a82c217c2d60ced61526b7",
+        "path": "cmake/recipes/external/glfw.cmake",
+        "declaration": "GIT_TAG"
+      },
+      {
+        "name": "https://github.com/libigl/libigl-tests-data",
+        "version": "19cedf96d70702d8b3a83eb27934780c542356fe",
+        "path": "cmake/recipes/external/libigl_tests_data.cmake",
+        "declaration": "GIT_TAG"
+      },
+      {
+        "name": "https://github.com/libigl/libigl-predicates",
+        "version": "decb7bc1260e689cbe008109e3cc5d3a5a433aea",
+        "path": "cmake/recipes/external/predicates.cmake",
+        "declaration": "GIT_TAG"
+      }
+    ]
+  },
+  {
+    "name": "open3d",
+    "dir": "real/open3d",
+    "base": "https://github.com/isl-org/Open3D",
+    "expected": [
+      {
+        "name": "https://github.com/curl/curl",
+        "version": "curl-8_14_1",
+        "path": "3rdparty/curl/curl.cmake",
+        "declaration": "URL"
+      },
+      {
+        "name": "https://gitlab.com/libeigen/eigen",
+        "version": "da7909592376c893dabbc4b6453a8ffe46b1eb8e",
+        "path": "3rdparty/eigen/eigen.cmake",
+        "declaration": "URL"
+      },
+      {
+        "name": "https://github.com/fmtlib/fmt",
+        "version": "${FMT_VER}",
+        "path": "3rdparty/fmt/fmt.cmake",
+        "declaration": "URL",
+        "uncheckedReason": "cmake-variable"
+      },
+      {
+        "name": "https://github.com/google/googletest",
+        "version": "v1.16.0",
+        "path": "3rdparty/googletest/googletest.cmake",
+        "declaration": "URL"
+      },
+      {
+        "name": "https://github.com/madler/zlib",
+        "version": "v1.3.1",
+        "path": "3rdparty/zlib/zlib.cmake",
+        "declaration": "URL"
+      }
+    ]
+  },
+  {
+    "name": "edge",
+    "dir": "edge",
+    "base": "https://github.com/example/app",
+    "expected": [
+      {
+        "name": "https://github.com/madler/zlib",
+        "version": "v1.3.1",
+        "path": "CMakeLists.txt",
+        "declaration": "GIT_TAG"
+      },
+      {
+        "name": "https://github.com/fmtlib/fmt",
+        "version": "${FMT_TAG}",
+        "path": "CMakeLists.txt",
+        "declaration": "GIT_TAG",
+        "uncheckedReason": "cmake-variable"
+      },
+      {
+        "name": "https://github.com/gabime/spdlog",
+        "version": "${SPDLOG_TAG}",
+        "path": "CMakeLists.txt",
+        "declaration": "GIT_TAG",
+        "uncheckedReason": "cmake-variable"
+      },
+      {
+        "name": "https://github.com/nlohmann/json",
+        "version": "${JSON_TAG}",
+        "path": "CMakeLists.txt",
+        "declaration": "GIT_TAG",
+        "uncheckedReason": "cmake-variable"
+      },
+      {
+        "name": "https://github.com/example/env",
+        "version": "$ENV{ENV_TAG}",
+        "path": "CMakeLists.txt",
+        "declaration": "GIT_TAG",
+        "uncheckedReason": "cmake-variable"
+      },
+      {
+        "name": "https://github.com/example/genex",
+        "version": "$<IF:$<CONFIG:Debug>,dev,v1>",
+        "path": "CMakeLists.txt",
+        "declaration": "URL",
+        "uncheckedReason": "cmake-variable"
+      },
+      {
+        "name": "https://github.com/example/default-branch",
+        "version": "HEAD",
+        "path": "CMakeLists.txt",
+        "declaration": "GIT_TAG"
+      },
+      {
+        "name": "https://github.com/example/head",
+        "version": "HEAD",
+        "path": "CMakeLists.txt",
+        "declaration": "GIT_TAG"
+      },
+      {
+        "name": "https://github.com/example/tracking",
+        "version": "origin/main",
+        "path": "CMakeLists.txt",
+        "declaration": "GIT_TAG"
+      },
+      {
+        "name": "https://github.com/example/short",
+        "version": "3327050",
+        "path": "CMakeLists.txt",
+        "declaration": "GIT_TAG"
+      },
+      {
+        "name": "https://github.com/example/upper",
+        "version": "3327050ca66ad34426a82c217c2d60ced61526b7",
+        "path": "CMakeLists.txt",
+        "declaration": "GIT_TAG"
+      },
+      {
+        "name": "https://github.com/example/sibling",
+        "version": "v2.0.0",
+        "path": "CMakeLists.txt",
+        "declaration": "GIT_TAG"
+      },
+      {
+        "name": "https://github.com/google/googletest",
+        "version": "03597a01ee50ed33e9dfd640b249b4be3799d395",
+        "path": "CMakeLists.txt",
+        "declaration": "URL"
+      },
+      {
+        "name": "https://github.com/libuv/libuv",
+        "version": "v1.48.0",
+        "path": "cmake/deps.cmake",
+        "declaration": "URL"
+      },
+      {
+        "name": "https://github.com/tencent/rapidjson",
+        "version": "v1.1.0",
+        "path": "cmake/deps.cmake",
+        "declaration": "URL"
+      },
+      {
+        "name": "https://github.com/example/nightly",
+        "version": "refs/heads/main",
+        "path": "cmake/deps.cmake",
+        "declaration": "URL"
+      },
+      {
+        "name": "https://git.example.com/group/sub/lib",
+        "version": "v2.1",
+        "path": "cmake/deps.cmake",
+        "declaration": "URL"
+      },
+      {
+        "name": "ext_zlibnet",
+        "version": "",
+        "path": "cmake/deps.cmake",
+        "declaration": "URL",
+        "uncheckedReason": "cmake-archive-url"
+      },
+      {
+        "name": "ext_svn",
+        "version": "",
+        "path": "cmake/deps.cmake",
+        "declaration": "URL",
+        "uncheckedReason": "cmake-not-git"
+      },
+      {
+        "name": "https://bitbucket.org/example/bitbucket-lib",
+        "version": "v1.2.0",
+        "path": "cmake/deps.cmake",
+        "declaration": "CPM"
+      },
+      {
+        "name": "https://gitlab.com/example/gitlab-lib",
+        "version": "v3",
+        "path": "cmake/deps.cmake",
+        "declaration": "CPM"
+      },
+      {
+        "name": "https://github.com/example/full",
+        "version": "v1.0.1",
+        "path": "cmake/deps.cmake",
+        "declaration": "CPM"
+      },
+      {
+        "name": "https://github.com/example/uri-lib",
+        "version": "v0.9",
+        "path": "cmake/deps.cmake",
+        "declaration": "CPM"
+      },
+      {
+        "name": "https://github.com/example/archive-lib",
+        "version": "v4.0",
+        "path": "cmake/deps.cmake",
+        "declaration": "URL"
+      },
+      {
+        "name": "https://github.com/example/no-version",
+        "version": "v",
+        "path": "cmake/deps.cmake",
+        "declaration": "CPM"
+      },
+      {
+        "name": "https://github.com/example/declared",
+        "version": "v5.1",
+        "path": "cmake/deps.cmake",
+        "declaration": "CPM"
+      },
+      {
+        "name": "https://github.com/example/found",
+        "version": "v6.0.0",
+        "path": "cmake/deps.cmake",
+        "declaration": "CPM"
+      },
+      {
+        "name": "https://github.com/example/bracket",
+        "version": "v7",
+        "path": "cmake/deps.cmake",
+        "declaration": "GIT_TAG"
+      },
+      {
+        "name": "https://github.com/example/quoted",
+        "version": "v8",
+        "path": "cmake/deps.cmake",
+        "declaration": "GIT_TAG"
+      },
+      {
+        "name": "${name}",
+        "version": "",
+        "path": "cmake/deps.cmake",
+        "declaration": "GIT_TAG",
+        "uncheckedReason": "cmake-variable"
+      }
+    ]
+  },
+  {
+    "name": "edge-without-base",
+    "dir": "edge",
+    "base": "",
+    "expected": [
+      {
+        "name": "https://github.com/madler/zlib",
+        "version": "v1.3.1",
+        "path": "CMakeLists.txt",
+        "declaration": "GIT_TAG"
+      },
+      {
+        "name": "https://github.com/fmtlib/fmt",
+        "version": "${FMT_TAG}",
+        "path": "CMakeLists.txt",
+        "declaration": "GIT_TAG",
+        "uncheckedReason": "cmake-variable"
+      },
+      {
+        "name": "https://github.com/gabime/spdlog",
+        "version": "${SPDLOG_TAG}",
+        "path": "CMakeLists.txt",
+        "declaration": "GIT_TAG",
+        "uncheckedReason": "cmake-variable"
+      },
+      {
+        "name": "https://github.com/nlohmann/json",
+        "version": "${JSON_TAG}",
+        "path": "CMakeLists.txt",
+        "declaration": "GIT_TAG",
+        "uncheckedReason": "cmake-variable"
+      },
+      {
+        "name": "https://github.com/example/env",
+        "version": "$ENV{ENV_TAG}",
+        "path": "CMakeLists.txt",
+        "declaration": "GIT_TAG",
+        "uncheckedReason": "cmake-variable"
+      },
+      {
+        "name": "https://github.com/example/genex",
+        "version": "$<IF:$<CONFIG:Debug>,dev,v1>",
+        "path": "CMakeLists.txt",
+        "declaration": "URL",
+        "uncheckedReason": "cmake-variable"
+      },
+      {
+        "name": "https://github.com/example/default-branch",
+        "version": "HEAD",
+        "path": "CMakeLists.txt",
+        "declaration": "GIT_TAG"
+      },
+      {
+        "name": "https://github.com/example/head",
+        "version": "HEAD",
+        "path": "CMakeLists.txt",
+        "declaration": "GIT_TAG"
+      },
+      {
+        "name": "https://github.com/example/tracking",
+        "version": "origin/main",
+        "path": "CMakeLists.txt",
+        "declaration": "GIT_TAG"
+      },
+      {
+        "name": "https://github.com/example/short",
+        "version": "3327050",
+        "path": "CMakeLists.txt",
+        "declaration": "GIT_TAG"
+      },
+      {
+        "name": "https://github.com/example/upper",
+        "version": "3327050ca66ad34426a82c217c2d60ced61526b7",
+        "path": "CMakeLists.txt",
+        "declaration": "GIT_TAG"
+      },
+      {
+        "name": "sibling",
+        "version": "",
+        "path": "CMakeLists.txt",
+        "declaration": "GIT_TAG",
+        "uncheckedReason": "cmake-relative-url"
+      },
+      {
+        "name": "https://github.com/google/googletest",
+        "version": "03597a01ee50ed33e9dfd640b249b4be3799d395",
+        "path": "CMakeLists.txt",
+        "declaration": "URL"
+      },
+      {
+        "name": "https://github.com/libuv/libuv",
+        "version": "v1.48.0",
+        "path": "cmake/deps.cmake",
+        "declaration": "URL"
+      },
+      {
+        "name": "https://github.com/tencent/rapidjson",
+        "version": "v1.1.0",
+        "path": "cmake/deps.cmake",
+        "declaration": "URL"
+      },
+      {
+        "name": "https://github.com/example/nightly",
+        "version": "refs/heads/main",
+        "path": "cmake/deps.cmake",
+        "declaration": "URL"
+      },
+      {
+        "name": "https://git.example.com/group/sub/lib",
+        "version": "v2.1",
+        "path": "cmake/deps.cmake",
+        "declaration": "URL"
+      },
+      {
+        "name": "ext_zlibnet",
+        "version": "",
+        "path": "cmake/deps.cmake",
+        "declaration": "URL",
+        "uncheckedReason": "cmake-archive-url"
+      },
+      {
+        "name": "ext_svn",
+        "version": "",
+        "path": "cmake/deps.cmake",
+        "declaration": "URL",
+        "uncheckedReason": "cmake-not-git"
+      },
+      {
+        "name": "https://bitbucket.org/example/bitbucket-lib",
+        "version": "v1.2.0",
+        "path": "cmake/deps.cmake",
+        "declaration": "CPM"
+      },
+      {
+        "name": "https://gitlab.com/example/gitlab-lib",
+        "version": "v3",
+        "path": "cmake/deps.cmake",
+        "declaration": "CPM"
+      },
+      {
+        "name": "https://github.com/example/full",
+        "version": "v1.0.1",
+        "path": "cmake/deps.cmake",
+        "declaration": "CPM"
+      },
+      {
+        "name": "https://github.com/example/uri-lib",
+        "version": "v0.9",
+        "path": "cmake/deps.cmake",
+        "declaration": "CPM"
+      },
+      {
+        "name": "https://github.com/example/archive-lib",
+        "version": "v4.0",
+        "path": "cmake/deps.cmake",
+        "declaration": "URL"
+      },
+      {
+        "name": "https://github.com/example/no-version",
+        "version": "v",
+        "path": "cmake/deps.cmake",
+        "declaration": "CPM"
+      },
+      {
+        "name": "https://github.com/example/declared",
+        "version": "v5.1",
+        "path": "cmake/deps.cmake",
+        "declaration": "CPM"
+      },
+      {
+        "name": "https://github.com/example/found",
+        "version": "v6.0.0",
+        "path": "cmake/deps.cmake",
+        "declaration": "CPM"
+      },
+      {
+        "name": "https://github.com/example/bracket",
+        "version": "v7",
+        "path": "cmake/deps.cmake",
+        "declaration": "GIT_TAG"
+      },
+      {
+        "name": "https://github.com/example/quoted",
+        "version": "v8",
+        "path": "cmake/deps.cmake",
+        "declaration": "GIT_TAG"
+      },
+      {
+        "name": "${name}",
+        "version": "",
+        "path": "cmake/deps.cmake",
+        "declaration": "GIT_TAG",
+        "uncheckedReason": "cmake-variable"
+      }
+    ]
+  },
+  {
+    "name": "bitbucket-dc-relative",
+    "dir": "bitbucket-dc",
+    "base": "https://bitbucket.example.com/scm/tmd/tmd-submodules.git",
+    "expected": [
+      {
+        "name": "https://bitbucket.example.com/scm/tmd/tmd-relative-lib",
+        "version": "v1.0.0",
+        "path": "CMakeLists.txt",
+        "declaration": "GIT_TAG"
+      },
+      {
+        "name": "https://bitbucket.example.com/scm/other/other-lib",
+        "version": "3f9c15781638b3f18c5d2252a3296975c0befa0e",
+        "path": "CMakeLists.txt",
+        "declaration": "GIT_TAG"
+      }
+    ]
+  }
+]

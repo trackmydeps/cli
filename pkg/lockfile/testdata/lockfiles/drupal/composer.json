@@ -1,0 +1,12 @@
+{
+    "name": "fixture/drupal-site",
+    "repositories": [{"type": "composer", "url": "https://packages.drupal.org/8"}],
+    "require": {
+        "drupal/access_code": "2.0.3"
+    },
+    "provide": {"drupal/core": "10.2.0"},
+    "config": {"platform": {"php": "8.2.0"},
+        "audit": {
+            "block-insecure": false
+        }}
+}
