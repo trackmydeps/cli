@@ -62,8 +62,7 @@ CLI one.
 One upload per run, `POST <CVE_MONITOR_URL>/api/agent/uploads`, with this body and nothing else. The server queues
 the scan and answers with an id; the CLI then asks `GET /api/agent/uploads/<id>` every few seconds (sending nothing
 but the token) until the findings are ready, at most `--timeout` (default 10 minutes; the scan still finishes on the
-server and shows in the dashboard). A TrackMyDeps server without that route (404) gets the same body at `POST /api/agent/scans`, which
-answers in the request.
+server and shows in the dashboard).
 
 ```json
 {

@@ -286,22 +286,24 @@ func TestAQueuedUploadIsWaitedForAtMostTheTimeout(t *testing.T) {
 	}
 }
 
-func TestAnOlderServerGetsTheUploadInTheRequest(t *testing.T) {
-	var seen []string
-	server := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
-		seen = append(seen, r.URL.Path)
-		if r.URL.Path != "/api/agent/scans" {
-			w.WriteHeader(http.StatusNotFound)
-			_, _ = w.Write([]byte(`{"detail":"No route found"}`))
-			return
+// One request, no other route tried, and a message that says what to do.
+func TestAMissingOrRetiredUploadRouteIsAClearError(t *testing.T) {
+	for status, c := range map[int]struct{ body, want string }{
+		http.StatusNotFound: {`<html>not here</html>`, "no TrackMyDeps upload API at this address (404)"},
+		http.StatusGone:     {`{"error":"Update the CLI to 0.6.0."}`, "no longer supports this version of the CLI (410): update it, see https://github.com/trackmydeps/cli/releases. The server says: Update the CLI to 0.6.0."},
+	} {
+		var seen []string
+		server := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+			seen = append(seen, r.URL.Path)
+			w.WriteHeader(status)
+			_, _ = w.Write([]byte(c.body))
+		}))
+		client, slept := testClient(server.URL)
+		_, _, err := client.Send(context.Background(), Payload{})
+		server.Close()
+		if kind(err) != Rejected || !strings.Contains(err.Error(), c.want) || len(*slept) != 0 || !reflect.DeepEqual(seen, []string{"/api/agent/uploads"}) {
+			t.Errorf("%d: err %v, slept %v, requests %v", status, err, *slept, seen)
 		}
-		_, _ = w.Write([]byte(`{"project":{"id":3},"summary":{},"findings":[]}`))
-	}))
-	defer server.Close()
-	client, _ := testClient(server.URL)
-	result, _, err := client.Send(context.Background(), Payload{})
-	if err != nil || result.Project.ID != 3 || !reflect.DeepEqual(seen, []string{"/api/agent/uploads", "/api/agent/scans"}) {
-		t.Fatalf("result %+v, err %v, requests %v", result, err, seen)
 	}
 }
 

@@ -26,10 +26,22 @@ func TestText(t *testing.T) {
 		}
 	}
 	for in, want := range map[string]string{
-		"user:pw@host/a": "host/a", "git@host:a/b": "git@host:a/b", "host:a/b": "host:a/b", "/srv/a": "/srv/a", "https://u@h/a": "https://h/a",
+		"user:pw@host/a": "host/a", "token@host/a": "host/a", "host/a?token=x": "host/a", "host/a#token": "host/a", "git@host:a/b": "host:a/b", "https:/u:p@h/a": "https://h/a", "host:a/b": "host:a/b", "/srv/a": "/srv/a", "https://u@h/a": "https://h/a",
 	} {
 		if got := Repository(in); got != want {
 			t.Errorf("Repository(%q) = %q, want %q", in, got, want)
 		}
+	}
+	for in, want := range map[string]string{
+		"token@host/a": "host/a", "token:@host/a": "host/a", "user:pw@host/a": "host/a", "user:p@ss@host:8080/a": "host:8080/a", "host/a?token=x": "host/a", "https:/u:p@h/a": "https://h/a",
+		"npm:react@18.2.0": "npm:react@18.2.0", "npm:@types/node@1.2": "npm:@types/node@1.2", "@scope/pkg": "@scope/pkg", "1.2.3?": "1.2.3?", "acme/shop#2": "acme/shop#2",
+		"Shop #2": "Shop #2", "github.com/a/b": "github.com/a/b", "1.0.0-beta+x@y": "1.0.0-beta+x@y",
+	} {
+		if got := Value(in); got != want {
+			t.Errorf("Value(%q) = %q, want %q", in, got, want)
+		}
+	}
+	if got := Text("see token@host.com/a, u:p@h.cz:a and h.cz/a?t=x ok?"); got != "see host.com/a, h.cz:a and h.cz/a ok?" {
+		t.Errorf("Text in a sentence: %q", got)
 	}
 }

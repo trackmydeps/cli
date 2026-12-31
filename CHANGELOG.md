@@ -29,6 +29,8 @@ A pipeline that passed with 0.5.0 can fail with 0.5.1, because something in it w
 - **When several apply,** 2 wins over 3, and 3 over 1. The findings are printed in every case.
 - **Rate limits:** a 429 is waited for as long as the server's `Retry-After` says when that fits in `--timeout`, instead of
   three quick retries; otherwise the run exits 3 and says how long the wait would be.
+- **Only the current upload API:** a server without `POST /api/agent/uploads` (404) is an error, exit 2, instead of a second
+  try at the old `POST /api/agent/scans`. Check the address, or update a server of your own. A 410 says to update the CLI.
 - **Requirements files:** only valid requirement lines are sent. Invalid ones are listed by file and line number, never by
   their text, and exit 2. Names without a version in an included file are listed the same way and don't fail the run.
 - **`--project` is required** when the only name is a generic folder such as `/src` in a container without a git remote.
@@ -45,7 +47,8 @@ A pipeline that passed with 0.5.0 can fail with 0.5.1, because something in it w
 
 ### Security
 
-- User names, passwords, tokens and queries in URLs are removed from everything that is sent or printed.
+- User names, passwords, tokens and queries in URLs are removed from everything that is sent or printed, also from
+  addresses without a scheme (`token@host/a`, `host/a?token=x`).
 - A repository on the local disk is sent as its folder's name, not its full path.
 - `-r` in a requirements file could send lines of another file (`-r .env`) as package names.
 - The token and the inventory could follow a redirect, also from `https` to `http`.

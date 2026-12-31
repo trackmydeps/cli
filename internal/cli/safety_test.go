@@ -285,6 +285,15 @@ func TestCredentialsInURLsNeverLeave(t *testing.T) {
 			"CPMAddPackage(\"" + u + "c.zip?token=S3CRETq\")\nCPMAddPackage(\"" + u + "${X}.git@1\")\nCPMAddPackage(GIT_REPOSITORY " + u + "${Y}/d.git GIT_TAG v1)\n" +
 			"FetchContent_Declare(e GIT_REPOSITORY https://S3CRETuser:S3/CRETpass@git.example.com/e.git GIT_TAG v1)\nFetchContent_Declare(f GIT_REPOSITORY https://S3CRETuser:12ab/S3CRETpass@git.example.com/f.git GIT_TAG v1)\n" +
 			"FetchContent_Declare(g GIT_REPOSITORY S3CRETuser:S3CRETpass@git.example.com/g.git GIT_TAG v1)\nFetchContent_Declare(h GIT_REPOSITORY https://S3CRETuser:S3#CRETpass@git.example.com/h.git GIT_TAG v1)\n",
+		// Addresses without a scheme.
+		"bare/CMakeLists.txt": "FetchContent_Declare(a GIT_REPOSITORY S3CRETtok@git.example.com/a.git GIT_TAG v1)\nFetchContent_Declare(b GIT_REPOSITORY git.example.com/b.git?private_token=S3CRETq GIT_TAG v1)\n" +
+			"FetchContent_Declare(c GIT_REPOSITORY S3CRETtok@gitserver/c GIT_TAG v1)\nFetchContent_Declare(d GIT_REPOSITORY gitserver/d?token=S3CRETq GIT_TAG v1)\nFetchContent_Declare(e GIT_REPOSITORY https:/S3CRETuser:S3CRETpass@git.example.com/e GIT_TAG v1)\nCPMAddPackage(URL S3CRETtok@git.example.com/f.zip?token=S3CRETq)\n",
+		"bare/meson/meson.build":         "project('x')\n",
+		"bare/meson/subprojects/a.wrap":  "[wrap-git]\nurl = S3CRETtok@git.example.com/a.git?token=S3CRETq\nrevision = v1\n",
+		"bare/npm/package-lock.json":     `{"lockfileVersion": 3, "packages": {"": {}, "node_modules/a": {"version": "S3CRETtok@git.example.com/a"}, "node_modules/b": {"version": "gitserver/b?token=S3CRETq"}, "node_modules/c": {"version": "S3CRETtok@gitserver/c"}, "node_modules/d": {"version": "S3CRETuser:S3CRETpass@git.example.com:x/d"}}}`,
+		"bare/php/composer.lock":         `{"packages": [{"name": "acme/a", "version": "S3CRETtok@git.example.com/a?token=S3CRETq"}], "packages-dev": []}`,
+		"bare/py/requirements.txt":       "a @ S3CRETtok@git.example.com/a.whl\nb @ git.example.com/b.whl?token=S3CRETq\n-e S3CRETtok@git.example.com/c\n--index-url S3CRETtok@git.example.com/simple\n",
+		"bare/conan/conanfile.txt":       "[requires]\nzlib/1.3.1\nS3CRETtok@git.example.com/x\nfoo/git.example.com/x?token=S3CRETq\n",
 		"meson/meson.build":              "project('x')\n",
 		"meson/subprojects/a.wrap":       "[wrap-git]\nurl = " + u + "a.git?token=S3CRETq\nrevision = v1\npush-url = " + u + "\n",
 		"meson/subprojects/b.wrap":       "[wrap-git]\nurl = " + u + "b.git\n",

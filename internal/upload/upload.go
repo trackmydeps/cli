@@ -230,8 +230,7 @@ func NewHTTPClient() *http.Client {
 }
 
 // Send uploads the payload and returns the server's findings. It posts to /api/agent/uploads, which queues the scan
-// (202) and is polled until it is done, so a long scan never runs into a request timeout; a server without that route
-// (404, an older trackmydeps) gets /api/agent/scans, which answers in the request. raw is the answer as received.
+// (202) and is polled until it is done, so a long scan never runs into a request timeout. raw is the answer as received.
 func (c *Client) Send(ctx context.Context, payload Payload) (result Result, raw []byte, err error) {
 	body, err := json.Marshal(payload)
 	if err != nil {
@@ -240,10 +239,6 @@ func (c *Client) Send(ctx context.Context, payload Payload) (result Result, raw 
 	c.waited = 0
 	base := strings.TrimRight(c.URL, "/")
 	raw, accepted, err := c.send(ctx, base+"/api/agent/uploads", body, payload)
-	var uploadErr *Error
-	if err != nil && errors.As(err, &uploadErr) && uploadErr.Status == http.StatusNotFound {
-		raw, accepted, err = c.send(ctx, base+"/api/agent/scans", body, payload)
-	}
 	if err == nil && accepted != nil {
 		raw, err = c.wait(ctx, base, accepted, payload)
 	}
@@ -328,7 +323,7 @@ func (c *Client) wait(ctx context.Context, base string, q *queued, payload Paylo
 		case "done":
 			return state.Result, nil
 		case "failed":
-			// What POST /api/agent/scans would have answered, read the same way.
+			// The status says why, read like a request's own.
 			failed, _ := json.Marshal(map[string]string{"error": state.Error})
 			return nil, statusError(state.HTTPStatus, failed, http.Header{}, payload)
 		}
@@ -392,6 +387,9 @@ func (c *Client) post(ctx context.Context, endpoint string, body []byte, payload
 			return nil, nil, notOurs()
 		}
 		return nil, q, nil
+	}
+	if status == http.StatusNotFound {
+		return nil, nil, &Error{Kind: Rejected, Status: status, Msg: "There is no TrackMyDeps upload API at this address (404), so nothing was checked. CVE_MONITOR_URL is the dashboard's address without a path, https://trackmydeps.com; a server of your own may be older than this CLI needs."}
 	}
 	return nil, nil, statusError(status, raw, headers, payload)
 }
@@ -470,6 +468,12 @@ func statusKind(status int, raw []byte, headers http.Header, payload Payload) *E
 		return &Error{Kind: Auth, Msg: "The token was refused: it is invalid, revoked or expired. Create a new one under Settings, API tokens."}
 	case status == http.StatusConflict && headers.Get("Retry-After") != "":
 		return &Error{Kind: Busy, Msg: serverMessage(raw), RetryAfter: retryAfter(headers, 30*time.Second)}
+	case status == http.StatusGone:
+		msg := "The server no longer supports this version of the CLI (410): update it, see https://github.com/trackmydeps/cli/releases."
+		if said := serverMessage(raw); said != noDetails {
+			msg += " The server says: " + said
+		}
+		return &Error{Kind: Rejected, Msg: msg}
 	case status == http.StatusRequestEntityTooLarge:
 		packages := 0
 		for _, l := range payload.Lockfiles {
@@ -491,6 +495,8 @@ func serverCode(raw []byte) string {
 	_ = json.Unmarshal(raw, &body)
 	return body.Code
 }
+
+const noDetails = "no details"
 
 // serverMessage picks the error text out of a JSON error body.
 func serverMessage(raw []byte) string {
@@ -517,5 +523,5 @@ func serverMessage(raw []byte) string {
 			return body.Detail
 		}
 	}
-	return "no details"
+	return noDetails
 }

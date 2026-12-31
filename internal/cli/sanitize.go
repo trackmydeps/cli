@@ -50,7 +50,7 @@ var (
 // sanitize takes what must never leave out of the payload, whatever parser it came through: credentials in URLs and
 // paths of this machine. Every upload and every --dry-run goes through it.
 func sanitize(p *upload.Payload) {
-	p.Project.Name = redact.Repository(p.Project.Name)
+	p.Project.Name = redact.Value(p.Project.Name)
 	if p.Project.Branch != nil {
 		branch := redact.Text(*p.Project.Branch)
 		p.Project.Branch = &branch
@@ -59,7 +59,11 @@ func sanitize(p *upload.Payload) {
 		l := &p.Lockfiles[i]
 		for j := range l.Packages {
 			pkg := &l.Packages[j]
-			pkg.Name, pkg.Version = redact.Repository(pkg.Name), redact.Repository(pkg.Version)
+			if l.Ecosystem == "GIT" {
+				pkg.Name, pkg.Version = redact.Repository(pkg.Name), redact.Text(pkg.Version)
+			} else {
+				pkg.Name, pkg.Version = redact.Value(pkg.Name), redact.Value(pkg.Version)
+			}
 			pkg.Declaration = redact.Text(pkg.Declaration)
 			for k, source := range pkg.EvidenceSources {
 				pkg.EvidenceSources[k] = redact.Text(source)
